@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What side effects can caffeine cause at recommended doses, and what additional effects can occur at higher than recommended doses?",
+    "ideal_answer": "At recommended doses, caffeine can cause restlessness, irritability, nervousness, shakiness, headache, lightheadedness, sleeplessness, nausea, vomiting, and upset stomach. At higher than recommended doses it can also cause excitement, agitation, anxiety, confusion, a sensation of light flashing before the eyes, unusual sensitivity to touch and of other senses, ringing in the ears, frequent urination, muscle twitches or tremors, heart arrhythmias, rapid heartbeat, flushing, and convulsions."
+  },
+  {
+    "question": "How is celiac disease diagnosed?",
+    "ideal_answer": "Diagnosis usually starts with a blood test for antibodies to gluten (antigliadin, anti-endomysium, and antireticulin). An abnormal result points toward celiac disease, but further tests are needed to confirm it; doctors may also test for nutritional deficiencies such as low iron levels (anemia) and for fat in the stool. If these tests are suspicious, a biopsy of the small intestine is taken, usually by a gastroenterologist, using an endoscope passed through the mouth and stomach into the small intestine while the patient is awake but sedated. If the tissue shows damage characteristic of celiac disease, the diagnosis is established. The patient is then placed on a gluten-free diet, antibody levels are rechecked periodically, and after several months the intestine is biopsied again to confirm that it has healed."
+  },
+  {
+    "question": "Which medications should not be given to someone with chickenpox, and what can be used instead to reduce fever and discomfort?",
+    "ideal_answer": "Aspirin and any medications that contain aspirin or other salicylates must not be used with chickenpox, because they appear to increase the chance of developing Reye's syndrome. Fever and discomfort can be reduced with acetaminophen or another medication that does not contain aspirin. If a person is unsure which medications are safe, a doctor or pharmacist should be consulted."
+  },
+  {
+    "question": "How is carpal tunnel syndrome treated, from milder to more severe cases?",
+    "ideal_answer": "Treatment starts with splints that support the wrist and keep it from flexing inward; some people get significant relief wearing them to sleep at night, while others need to wear them all day, especially if their job stresses the wrist. Ibuprofen or other nonsteroidal anti-inflammatory drugs may be prescribed to decrease pain and swelling. In more advanced cases, steroids may be injected into the wrist to decrease inflammation. The most severe cases may need surgery that cuts the ligament crossing the wrist to give the median nerve more room. This surgery is done almost exclusively on an outpatient basis, often with local anesthesia or a nerve block rather than general anesthesia, and recovery is usually quick and without complications."
+  },
+  {
+    "question": "How should a patient prepare for a colonoscopy?",
+    "ideal_answer": "The patient should tell the doctor about any allergies to medications or anesthetics, bleeding problems, pregnancy, all current medications, any recent barium x-ray, and any heart valve replacement (so appropriate antibiotics can be given), and will sign a consent form after the risks are explained. The colon must be thoroughly cleaned or the exam cannot be done: the patient avoids solid food for 24–48 hours beforehand and takes only clear liquids such as juices, broth, and Jello, drinking plenty of water. The evening before the test a strong prescribed laxative is taken, and several 1 qt warm tap water enemas (or commercial enemas such as Fleet) may be needed on the morning of the exam, repeated until the return is clear of stool particles. On the morning of the exam the patient should not eat or drink anything."
+  },
+  {
+    "question": "What are the normal serum creatinine ranges for adult men and adult women, and what does a doubling of creatinine suggest?",
+    "ideal_answer": "Normal values vary from laboratory to laboratory but are generally 0.6–1.2 mg/dL for adult males and 0.5–1.1 mg/dL for adult females; males normally have higher levels because they generally have more muscle mass. A doubling of creatinine generally suggests a 50% reduction in kidney filtration rate."
+  },
+  {
+    "question": "What is the most common cause of Cushing's syndrome, and what categories of disease can also cause it?",
+    "ideal_answer": "The most common cause is the long-term use of glucocorticoid hormones in medications such as prednisone, which are used to dampen the immune response in conditions like rheumatoid arthritis, asthma, vasculitis, and lupus. Cushing's syndrome can also be caused by three categories of disease: a pituitary tumor producing abnormally large quantities of ACTH, abnormal production of ACTH by some source other than the pituitary (ectopic ACTH syndrome), or a tumor within the adrenal gland overproducing cortisol."
+  },
+  {
+    "question": "What symptoms does dengue fever cause, and what is the \"dengue triad\"?",
+    "ideal_answer": "After an incubation period of about five to eight days, symptoms appear suddenly and include high fever, chills, headache, eye pain, red eyes, enlarged lymph nodes, a red flush to the face, lower back pain, extreme weakness, and severe aches in the legs and joints. This first phase lasts about two to three days, then the fever drops rapidly and the patient sweats heavily. After about a day of feeling relatively well, the temperature rises again, though not as much as the first time, and a rash of small red bumps begins on the arms and legs and spreads to the chest, abdomen, and back, rarely affecting the face. The characteristic combination of fever, rash, and headache is called the \"dengue triad.\""
+  },
+  {
+    "question": "What precautions does the encyclopedia give for using echinacea?",
+    "ideal_answer": "Echinacea is considered safe in recommended doses. Pregnant or lactating women are advised not to take it in injection form. Because of its immune-modulating properties, people with systemic lupus erythematosus, rheumatoid arthritis, tuberculosis, leukemia, multiple sclerosis, or AIDS should consult their physician before using it. It should not be given to children under two years of age, and to older children only in consultation with a physician. It is most effective when taken at the first onset of cold or flu symptoms, and use should continue no longer than eight weeks; it may lose effectiveness over long periods, so use should be interrupted for at least several weeks to let the immune system rest and adjust."
+  },
+  {
+    "question": "What is the difference between episodic and chronic cluster headaches, and who is most affected by them?",
+    "ideal_answer": "Both types have the same symptoms. About 80% of cluster headaches are episodic, occurring during one- to five-month periods followed by six- to 24-month attack-free (remission) periods, while the remaining 20% are chronic and get no such reprieve. Cluster headaches afflict less than 0.5% of the population and predominantly affect men (approximately 80% of sufferers are male), with onset typically in the late 20s, although there is no absolute age restriction."
+  },
+  {
+    "question": "How is the severity of a concussion graded?",
+    "ideal_answer": "Concussion severity is graded on a three-point scale that is used as a basis for treatment decisions. Grade 1: no loss of consciousness, transient confusion, and other symptoms that resolve within 15 minutes. Grade 2: no loss of consciousness, transient confusion, and other symptoms that take more than 15 minutes to resolve. Grade 3: loss of consciousness for any period."
+  },
+  {
+    "question": "When can methotrexate be used to treat an ectopic pregnancy, and how is it given?",
+    "ideal_answer": "Methotrexate may be given if the ectopic pregnancy is discovered at a very early stage. The best results are obtained when the pregnancy is less than six weeks old and the tubal mass is no more than 1.4 in (3.5 cm) in diameter. It works by inhibiting the growth of rapidly growing cells. It is usually injected into the muscle in a single dose, but it may also be given intravenously or injected directly into the fallopian tube to dissolve the embryonic tissue, and the patient must be monitored after treatment."
+  },
+  {
+    "question": "How is diabetic ketoacidosis diagnosed, and what blood glucose and bicarbonate levels are typical?",
+    "ideal_answer": "Diagnosis requires demonstrating hyperglycemia, hyperketonemia, and acidosis; DKA is established if the patient's urine or blood is strongly positive for glucose and ketones. In DKA, glucose levels exceed 250 mg/dl and can reach 400 to 800 mg/dL, compared with an average of 80–110 mg/dl in a nondiabetic person. A low serum bicarbonate level, usually below 15 mEq/L, is also present and indicates acidosis."
+  },
+  {
+    "question": "What genetic mechanisms can cause Down syndrome?",
+    "ideal_answer": "Down syndrome results from an extra copy of chromosome 21 (trisomy 21), which can arise in three ways. Most cases are due to nondisjunction, an accident in forming a sperm or egg that leaves the cell with 24 chromosomes, so the baby has 47; the majority involve the mother's egg, while less than 25% involve the sperm. In about 1–2% of cases (mosaic), the egg and sperm are normal but one cell divides abnormally shortly after fertilization, creating a line of cells with an extra chromosome 21, so the person has both 46- and 47-chromosome cells. In about 3–4% of cases (translocation), part of chromosome 21 breaks off and attaches to another chromosome, so each cell still has 46 chromosomes but the extra piece of chromosome 21 causes the syndrome."
+  },
+  {
+    "question": "Which treatments for emphysema have been shown to slow the disease or improve survival?",
+    "ideal_answer": "Emphysema treatments do not cure or reverse the lung damage, but they may slow progression, relieve symptoms, and help control complications. Only quitting smoking has been shown to slow the progression of the disease, and among all other treatments only oxygen therapy has been shown to increase survival. Home oxygen therapy may improve survival in patients with advanced emphysema who also have low blood oxygen levels, and it is most effective when used at least 18, and preferably 24, hours per day."
+  }
+]

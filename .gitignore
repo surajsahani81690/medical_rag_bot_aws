@@ -1,0 +1,56 @@
+# ---------- Secrets (never commit) ----------
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# ---------- Virtual environments ----------
+myenv/
+venv/
+.venv/
+env/
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ---------- Local vector index (rebuildable) ----------
+faiss_index/
+faiss_dump.json
+
+# ---------- Local databases and caches ----------
+*.db
+*.sqlite
+*.sqlite3
+dump.rdb
+
+# ---------- Evaluation tool caches and outputs ----------
+.deepeval/
+.deepeval_cache.json
+.deepeval-cache.json
+
+# ---------- Logs ----------
+*.log
+logs/
+
+# ---------- Editors and OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+redis_code.py
+test.py
+test2.py
+uv.lock
+pyproject.toml
+.python-version
+# ---------- Optional ----------
+# The Gale Encyclopedia PDF is copyrighted. Uncomment to keep it out of GitHub:

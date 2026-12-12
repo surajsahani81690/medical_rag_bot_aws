@@ -1,0 +1,897 @@
+[
+  {
+    "id": "g001",
+    "query": "What causes the intestinal damage in celiac disease?",
+    "ideal_context": [
+      "Celiac disease Definition Celiac disease is a disease of the digestive system that damages the small intestine and interferes with the absorption of nutrients from food. Description Celiac disease occurs when the body reacts abnormally to gluten, a protein found in wheat, rye, barley, and possibly oats. When someone with celiac disease eats foods containing gluten, that person’s immune system causes an inflammatory response in the small intestine, which damages the tissues and results in impaired ability to absorb nutrients from foods. The inflammation and malabsorption create wide-ranging problems in many systems of the body. Since the body’s own immune system causes the damage, celiac disease is classified as an",
+      "Or, they may require more exposure to the stimulus before developing the disease than someone with a genetic predisposition. Some of the things which may provoke a reaction include surgery, especially gastrointestinal surgery; a change to a low fat diet, which has an increased number of wheat-based foods; pregnancy ; childbirth; severe emotional stress; or a viral infection. This combination of genetic susceptibility and an outside agent leads to celiac disease. Each person with celiac disease is affected differently. When food containing gluten reaches the small intestine, the immune system begins to attack a substance called gliadin, which is found in the gluten. The resulting inflammation causes damage to the delicate finger-like structures in the intestine, called villi, where food absorption actually takes place. The patient may experience a number of symptoms related to the inflammation and the chemicals it releases, and/or the lack of ability to absorb"
+    ],
+    "expected_output": "Celiac disease occurs when the body reacts abnormally to gluten, a protein found in wheat, rye, barley, and possibly oats. When a person with celiac disease eats gluten, the immune system causes an inflammatory response in the small intestine. The immune system attacks a substance called gliadin found in gluten, and the resulting inflammation damages the delicate finger-like villi where food absorption takes place, which impairs the ability to absorb nutrients.",
+    "source_entry": "Celiac disease",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "57"
+    ],
+    "source_chunk_ids": [
+      "91ebda76-49f2-4d4b-bf38-8de567954f74",
+      "59e4fc18-7b28-42bf-a1cc-f8c0cf214e58"
+    ]
+  },
+  {
+    "id": "g002",
+    "query": "Who is most likely to develop celiac disease, and how does family history affect the risk?",
+    "ideal_context": [
+      "systems of the body. Since the body’s own immune system causes the damage, celiac disease is classified as an “autoimmune” disorder. Celiac disease may also be called sprue, nontropical sprue, gluten sensitive enteropathy, celiac sprue, and adult celiac disease. Celiac disease may be discovered at any age, from infancy through adulthood. The disorder is more commonly found among white Europeans or in people of European descent. It is very unusual to find celiac disease in African or Asian people. The exact incidence of the disease is uncertain. Estimates vary from one in 5000, to as many as one in every 300 individuals with this background. The prevalence of celiac disease seems to be different from one European country to another, and between Europe and the United States. This may be due to differences in diet and/or unrecognized disease. A recent study of random blood samples tested for celiac disease in the US showed one in 250 testing positive. It is",
+      "recent study of random blood samples tested for celiac disease in the US showed one in 250 testing positive. It is clearly underdiagnosed, probably due to the symptoms being attributed to another problem, or lack of knowledge about celiac disease by physicians and laboratories. Because of the known genetic component, relatives of patients with celiac disease are considered at higher risk for the disorder. Because celiac disease has a hereditary influence, close relatives (especially first degree relatives, such as children, siblings, and parents) have a higher risk of being affected with the condition. The chance that a first degree relative of someone with celiac disease will have the disease is about 10%. As more is learned about celiac disease, it becomes evident that it has many variations which may not produce typical symptoms. It may even be clinically “silent,” where no obvious problems related to the disease are apparent. Causes and symptoms"
+    ],
+    "expected_output": "Celiac disease can be discovered at any age, from infancy through adulthood. It is more commonly found among white Europeans or people of European descent and is very unusual in African or Asian people. Because it has a hereditary influence, close relatives, especially first degree relatives such as children, siblings, and parents, have a higher risk, and the chance that a first degree relative of someone with celiac disease will have it is about 10%.",
+    "source_entry": "Celiac disease",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "57"
+    ],
+    "source_chunk_ids": [
+      "366a8056-1074-4f0e-aead-cc15f5e7488f",
+      "0f375541-3472-4b5b-9689-9c6e0bd42e35"
+    ]
+  },
+  {
+    "id": "g003",
+    "query": "What can trigger celiac disease in a person who is genetically predisposed?",
+    "ideal_context": [
+      "duce typical symptoms. It may even be clinically “silent,” where no obvious problems related to the disease are apparent. Causes and symptoms Celiac disease can run in families and has a genetic basis, although the pattern of inheritance is complicated. The type of inheritance pattern that celiac disease follows is called multifactorial (caused by many factors, both genetic and environmental). Researchers think that several factors must exist in order for the disease to occur. The patient must have a genetic predisposition to develop the disorder. Then, something in their environment acts as a stimulus, or “trigger,” to their immune system, causing the disease to become active for the first time. For conditions with multifactorial inheritance, people without the genetic predisposition are less likely to develop the condition with exposure to the same triggers. Or, they may require more exposure to the stimulus before developing the disease than someone with a",
+      "Or, they may require more exposure to the stimulus before developing the disease than someone with a genetic predisposition. Some of the things which may provoke a reaction include surgery, especially gastrointestinal surgery; a change to a low fat diet, which has an increased number of wheat-based foods; pregnancy ; childbirth; severe emotional stress; or a viral infection. This combination of genetic susceptibility and an outside agent leads to celiac disease. Each person with celiac disease is affected differently. When food containing gluten reaches the small intestine, the immune system begins to attack a substance called gliadin, which is found in the gluten. The resulting inflammation causes damage to the delicate finger-like structures in the intestine, called villi, where food absorption actually takes place. The patient may experience a number of symptoms related to the inflammation and the chemicals it releases, and/or the lack of ability to absorb"
+    ],
+    "expected_output": "Celiac disease follows a multifactorial inheritance pattern: the person needs a genetic predisposition, and then something in the environment acts as a trigger that activates the immune system for the first time. Possible triggers include surgery (especially gastrointestinal surgery), a change to a low fat diet with more wheat-based foods, pregnancy, childbirth, severe emotional stress, or a viral infection.",
+    "source_entry": "Celiac disease",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "57"
+    ],
+    "source_chunk_ids": [
+      "b2d3301c-aa67-47c7-a03c-24cf76cc48ee",
+      "59e4fc18-7b28-42bf-a1cc-f8c0cf214e58"
+    ]
+  },
+  {
+    "id": "g004",
+    "query": "What are the typical digestive symptoms of celiac disease?",
+    "ideal_context": [
+      "number of symptoms related to the inflammation and the chemicals it releases, and/or the lack of ability to absorb nutrients from food, which can cause malnutrition. The most commonly recognized symptoms of celiac disease relate to the improper absorption of food in the gastrointestinal system. Many patients with gastrointestinal symptoms will have diarrhea and fatty, greasy,",
+      "unusually foul-smelling stools. The patient may complain of excessive gas (flatulence), distended abdomen, weight loss, and generalized weakness. Not all people have digestive system complications; some people only have irritability or depression. Irritability is one of the most common symptoms in children with celiac disease. Not all patients have these problems. Unrecognized and therefore untreated celiac disease may cause or contribute to a variety of other conditions. The decreased ability to digest, absorb, and utilize food properly (malabsorption) may cause anemia (low red blood count ) from iron deficiency or easy bruising from a lack of vitamin K. Poor mineral absorption may result in osteoporosis, or “brittle bones,” which may lead to bone fractures. Vitamin D levels may be insufficient and bring about a “softening” of bones (osteomalacia), which produces pain and bony deformities, such as flattening or bending."
+    ],
+    "expected_output": "Many patients with gastrointestinal symptoms have diarrhea and fatty, greasy, unusually foul-smelling stools. They may also have excessive gas (flatulence), a distended abdomen, weight loss, and generalized weakness. Not everyone has digestive symptoms: some people only have irritability or depression, and irritability is one of the most common symptoms in children with celiac disease.",
+    "source_entry": "Celiac disease",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "57",
+      "58"
+    ],
+    "source_chunk_ids": [
+      "7f432cd2-102c-497e-9265-a9032adb4aa8",
+      "728f844c-8aed-430a-ad5c-6e94f1d854eb"
+    ]
+  },
+  {
+    "id": "g005",
+    "query": "What complications can untreated celiac disease cause because of poor nutrient absorption?",
+    "ideal_context": [
+      "unusually foul-smelling stools. The patient may complain of excessive gas (flatulence), distended abdomen, weight loss, and generalized weakness. Not all people have digestive system complications; some people only have irritability or depression. Irritability is one of the most common symptoms in children with celiac disease. Not all patients have these problems. Unrecognized and therefore untreated celiac disease may cause or contribute to a variety of other conditions. The decreased ability to digest, absorb, and utilize food properly (malabsorption) may cause anemia (low red blood count ) from iron deficiency or easy bruising from a lack of vitamin K. Poor mineral absorption may result in osteoporosis, or “brittle bones,” which may lead to bone fractures. Vitamin D levels may be insufficient and bring about a “softening” of bones (osteomalacia), which produces pain and bony deformities, such as flattening or bending.",
+      "“softening” of bones (osteomalacia), which produces pain and bony deformities, such as flattening or bending. Defects in the tooth enamel, characteristic of celiac disease, may be recognized by dentists. Celiac disease may be discovered during medical tests performed to investigate failure to thrive in infants, or lack of proper growth in children and adolescents. People with celiac disease may also experience lactose intolerance because they don’t produce enough of the enzyme lactase, which breaks down the sugar in milk into a form the body can absorb. Other symptoms can include muscle cramps, fatigue, delayed growth, tingling or numbness in the legs (from nerve damage), pale sores in the mouth (called aphthus ulcers), tooth discoloration, or missed menstrual periods (due to severe weight loss). A distinctive, painful skin rash, called dermatitis herpetiformis, may be the first sign of celiac disease. Approximately 10% of patients with celiac disease have"
+    ],
+    "expected_output": "Malabsorption from untreated celiac disease can cause anemia from iron deficiency and easy bruising from a lack of vitamin K. Poor mineral absorption may result in osteoporosis, which may lead to bone fractures, and insufficient vitamin D can cause osteomalacia, a softening of the bones that produces pain and bony deformities. Other effects include tooth enamel defects, failure to thrive or lack of proper growth in children and adolescents, and lactose intolerance because not enough of the enzyme lactase is produced.",
+    "source_entry": "Celiac disease",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "58"
+    ],
+    "source_chunk_ids": [
+      "728f844c-8aed-430a-ad5c-6e94f1d854eb",
+      "80069ee3-e029-4049-995c-fe2f9d4547e2"
+    ]
+  },
+  {
+    "id": "g006",
+    "query": "What is dermatitis herpetiformis and how is it related to celiac disease?",
+    "ideal_context": [
+      "“softening” of bones (osteomalacia), which produces pain and bony deformities, such as flattening or bending. Defects in the tooth enamel, characteristic of celiac disease, may be recognized by dentists. Celiac disease may be discovered during medical tests performed to investigate failure to thrive in infants, or lack of proper growth in children and adolescents. People with celiac disease may also experience lactose intolerance because they don’t produce enough of the enzyme lactase, which breaks down the sugar in milk into a form the body can absorb. Other symptoms can include muscle cramps, fatigue, delayed growth, tingling or numbness in the legs (from nerve damage), pale sores in the mouth (called aphthus ulcers), tooth discoloration, or missed menstrual periods (due to severe weight loss). A distinctive, painful skin rash, called dermatitis herpetiformis, may be the first sign of celiac disease. Approximately 10% of patients with celiac disease have",
+      "herpetiformis, may be the first sign of celiac disease. Approximately 10% of patients with celiac disease have this rash, but it is estimated that 85% or more of patients with the rash have the disease. Many disorders are associated with celiac disease, though the nature of the connection is unclear. One type of epilepsy is linked to celiac disease. Once their celiac disease is successfully treated, a significant number of these patients have fewer or no seizures. Patients with alopecia areata, a condition where hair loss occurs in sharply defined areas, have been shown to have a higher risk of celiac disease than the general population. There appears to be a higher percentage of celiac disease among people with Down syndrome , but the link between the conditions is unknown. Several conditions attributed to a disorder of the immune system have been associated with celiac disease. People with insulin dependent diabetes (type I) have a"
+    ],
+    "expected_output": "Dermatitis herpetiformis is a distinctive, painful skin rash that may be the first sign of celiac disease. Approximately 10% of patients with celiac disease have this rash, but it is estimated that 85% or more of patients with the rash have celiac disease.",
+    "source_entry": "Celiac disease",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "58"
+    ],
+    "source_chunk_ids": [
+      "80069ee3-e029-4049-995c-fe2f9d4547e2",
+      "c2b5298f-425a-459c-9832-72f153b8722f"
+    ]
+  },
+  {
+    "id": "g007",
+    "query": "Which other conditions are associated with celiac disease?",
+    "ideal_context": [
+      "herpetiformis, may be the first sign of celiac disease. Approximately 10% of patients with celiac disease have this rash, but it is estimated that 85% or more of patients with the rash have the disease. Many disorders are associated with celiac disease, though the nature of the connection is unclear. One type of epilepsy is linked to celiac disease. Once their celiac disease is successfully treated, a significant number of these patients have fewer or no seizures. Patients with alopecia areata, a condition where hair loss occurs in sharply defined areas, have been shown to have a higher risk of celiac disease than the general population. There appears to be a higher percentage of celiac disease among people with Down syndrome , but the link between the conditions is unknown. Several conditions attributed to a disorder of the immune system have been associated with celiac disease. People with insulin dependent diabetes (type I) have a",
+      "immune system have been associated with celiac disease. People with insulin dependent diabetes (type I) have a much higher incidence of celiac disease. One source estimates that as many as one in 20 insulin-dependent diabetics may have celiac disease. Patients with other conditions where celiac disease may be more commonly found include those with juvenile chronic arthritis, some thyroid diseases, and IgA deficiency. There is an increased risk of intestinal lymphoma, a type of cancer, in individuals with celiac disease. Successful treatment of the celiac disease seems to decrease the chance of developing lymphoma. Diagnosis Because of the variety of ways celiac disease can manifest itself, it is often not discovered promptly. Its symptoms are similar to many other conditions including irritible bowel syndrome, Crohn’s disease , ulcerative colitis , diverticulosis, intestinal infections, chronic fatigue syndrome , and depression. The condition may"
+    ],
+    "expected_output": "One type of epilepsy is linked to celiac disease, and a significant number of these patients have fewer or no seizures once their celiac disease is successfully treated. Alopecia areata and Down syndrome are also associated with a higher risk or percentage of celiac disease. Immune-related conditions associated with it include insulin dependent (type I) diabetes, where as many as one in 20 patients may have celiac disease, as well as juvenile chronic arthritis, some thyroid diseases, and IgA deficiency. People with celiac disease also have an increased risk of intestinal lymphoma, and successful treatment seems to decrease that chance.",
+    "source_entry": "Celiac disease",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "58"
+    ],
+    "source_chunk_ids": [
+      "c2b5298f-425a-459c-9832-72f153b8722f",
+      "3d43320f-d8c2-4867-ba0f-9d1b8feef094"
+    ]
+  },
+  {
+    "id": "g008",
+    "query": "How is celiac disease diagnosed?",
+    "ideal_context": [
+      "colitis , diverticulosis, intestinal infections, chronic fatigue syndrome , and depression. The condition may persist without diagnosis for so long that the patient accepts a general feeling of illness as normal. This leads to further delay in identifying and treating the disorder. It is not unusual for the disease to be identified in the course of medical investigations for seemingly unrelated problems. For example, celiac disease has been discovered during testing to find the cause of infertility. If celiac disease is suspected, a blood test can be ordered. This test looks for the antibodies to gluten (called antigliadin, anti-endomysium, and antireticulin) that the immune system produces in celiac disease. Antibodies are chemicals produced by the immune system in response to substances that the body perceives to be threatening. Some experts advocate not just evaluating patients with symptoms, but using these blood studies as a screening test for",
+      "experts advocate not just evaluating patients with symptoms, but using these blood studies as a screening test for high-risk individuals, such as those with relatives (especially first degree relatives) known to have the disorder. An abnormal result points towards celiac disease, but further tests are needed to confirm the diagnosis. Because celiac disease affects the ability of the body to absorb nutrients from food, several tests may be ordered to look for nutritional deficiencies. For example, doctors may order a test of iron levels in the blood because low levels of iron (anemia) may accompany celiac disease. Doctors may also order a test for fat in the stool, since celiac disease prevents the body from absorbing fat from food. If these tests above are suspicious for celiac disease, the next step is a biopsy (removal of a tiny piece of tissue surgically) of the small intestine. This is usually done by a gastroenterologist, a physician who specializes in diagnos-",
+      "surgically) of the small intestine. This is usually done by a gastroenterologist, a physician who specializes in diagnosing and treating bowel disorders. It is generally performed in the office, or in a hospital’s outpatient department. The patient remains awake, but is sedated. A narrow tube, called an endoscope, is passed through the mouth, down through the stomach, and into the small intestine. A small sample of tissue is taken and sent to the laboratory for analysis. If it shows a pattern of tissue damage characteristic of celiac disease, the diagnosis is established.",
+      "The patient is then placed on a gluten-free diet (GFD). The physician will periodically recheck the level of antibody in the patient’s blood. After several months, the small intestine is biopsied again. If the diagnosis of celiac disease was correct (and the patient followed the rigorous diet), healing of the intestine will be apparent. Most experts agree that it is necessary to follow these steps in order to be sure of an accurate diagnosis. Treatment The only treatment for celiac disease is a gluten-free diet. This may be easy for the doctor to prescribe, but difficult for the patient to follow. For most people, adhering to this diet will stop symptoms and prevent damage to the intestines. Damaged villi can be functional again in three to six months. This diet must be followed for life. For people whose symptoms are cured by the gluten-free diet, this is further evidence that their diagnosis is correct. Gluten is present in any product that contains wheat,"
+    ],
+    "expected_output": "If celiac disease is suspected, a blood test looks for antibodies to gluten (antigliadin, anti-endomysium, and antireticulin). An abnormal result points toward celiac disease but further tests are needed to confirm it; doctors may also test iron levels in the blood and fat in the stool to look for nutritional deficiencies. If these tests are suspicious, a biopsy of the small intestine is done, usually by a gastroenterologist, with an endoscope passed through the mouth and stomach into the small intestine while the patient is sedated but awake. A pattern of tissue damage characteristic of celiac disease establishes the diagnosis. The patient is then placed on a gluten-free diet, antibody levels are rechecked, and after several months the intestine is biopsied again to see whether it has healed.",
+    "source_entry": "Celiac disease",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "58",
+      "59"
+    ],
+    "source_chunk_ids": [
+      "65c435db-f063-421e-b0f0-99563524ce5d",
+      "ea74d698-d74f-4bff-8ac8-feec275e0969",
+      "e2fca409-2ad6-4a29-9b06-4c683df67135",
+      "eae8eec2-eda0-41bc-a963-716ccfa5fe9b"
+    ]
+  },
+  {
+    "id": "g009",
+    "query": "What is the treatment for celiac disease and how long does it need to be followed?",
+    "ideal_context": [
+      "The patient is then placed on a gluten-free diet (GFD). The physician will periodically recheck the level of antibody in the patient’s blood. After several months, the small intestine is biopsied again. If the diagnosis of celiac disease was correct (and the patient followed the rigorous diet), healing of the intestine will be apparent. Most experts agree that it is necessary to follow these steps in order to be sure of an accurate diagnosis. Treatment The only treatment for celiac disease is a gluten-free diet. This may be easy for the doctor to prescribe, but difficult for the patient to follow. For most people, adhering to this diet will stop symptoms and prevent damage to the intestines. Damaged villi can be functional again in three to six months. This diet must be followed for life. For people whose symptoms are cured by the gluten-free diet, this is further evidence that their diagnosis is correct. Gluten is present in any product that contains wheat,",
+      "Help in dietary planning is available from dieticians (healthcare professionals specializing in food and nutrition) or from support groups for individuals with celiac disease. There are many cookbooks on the market specifically for those on a GFD. Treating celiac disease with a GFD is almost always completely effective. Gastrointestinal complaints and other symptoms are alleviated. Secondary complications, such as anemia and osteoporosis, resolve in almost all patients. People who have experienced lactose intolerance related to their celiac disease usually see those symptoms subside, as well. Although there is no risk and much potential benefit to this treatment, it is clear that avoiding all foods containing gluten can be difficult. Experts emphasize the need for lifelong adherence to the GFD to avoid the long-term complications of this disorder. They point out that although the disease may have symptom-free periods if the diet is not followed, silent"
+    ],
+    "expected_output": "The only treatment for celiac disease is a gluten-free diet (GFD), which must be followed for life. For most people it stops symptoms and prevents damage to the intestines, and damaged villi can be functional again in three to six months. A GFD is almost always completely effective, and complications such as anemia and osteoporosis resolve in almost all patients. Experts stress lifelong adherence because silent damage continues if the diet is not followed, and celiac disease cannot be outgrown or cured.",
+    "source_entry": "Celiac disease",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "59"
+    ],
+    "source_chunk_ids": [
+      "eae8eec2-eda0-41bc-a963-716ccfa5fe9b",
+      "a071625f-a90c-4806-bacf-10c6cf02e4b3"
+    ]
+  },
+  {
+    "id": "g010",
+    "query": "Where can gluten be hidden, and which foods are allowed on a gluten-free diet?",
+    "ideal_context": [
+      "this is further evidence that their diagnosis is correct. Gluten is present in any product that contains wheat, rye, barley, or oats. It helps make bread rise, and gives many foods a smooth, pleasing texture. In addition to the many obvious places gluten can be found in a normal diet, such as breads, cereals, and pasta, there are many hidden sources of gluten. These include ingredients added to foods to improve texture or enhance flavor and products used in food packaging. Gluten may even be present on surfaces used for food preparation or cooking. Fresh foods that have not been artificially processed, such as fruits, vegetables, and meats, are permitted as part of a GFD. Gluten-free foods can be found in health food stores and in some supermarkets. Mail-order food companies often have a selection of gluten-free products. Help in dietary planning is available from dieticians (healthcare professionals specializing in food and nutri-"
+    ],
+    "expected_output": "Gluten is present in any product containing wheat, rye, barley, or oats. Besides obvious sources such as breads, cereals, and pasta, hidden sources include ingredients added to foods to improve texture or enhance flavor and products used in food packaging. Gluten may even be present on surfaces used for food preparation or cooking. Fresh foods that have not been artificially processed, such as fruits, vegetables, and meats, are permitted on a gluten-free diet.",
+    "source_entry": "Celiac disease",
+    "question_type": "single_chunk",
+    "source_pages": [
+      "59"
+    ],
+    "source_chunk_ids": [
+      "a339d296-9be4-4041-9c8e-f6d7da19b0b0"
+    ]
+  },
+  {
+    "id": "g011",
+    "query": "What is the long-term outlook for celiac disease, including cases where the gluten-free diet stops working?",
+    "ideal_context": [
+      "order. They point out that although the disease may have symptom-free periods if the diet is not followed, silent damage continues to occur. Celiac disease cannot be “outgrown” or cured, according to medical authorities. Prognosis Patients with celiac disease must adhere to a strict GFD throughout their lifetime. Once the diet has been followed for several years, individuals with celiac disease have similar mortality rates as the general population. However, about 10% of people with celiac disease develop a cancer involving the gastrointestinal tract (both carcinoma and lymphoma). There are a small number of patients who develop a",
+      "develop a cancer involving the gastrointestinal tract (both carcinoma and lymphoma). There are a small number of patients who develop a refractory type of celiac disease, where the GFD no longer seems effective. Once the diet has been thoroughly assessed to ensure no hidden sources of gluten are causing the problem, medications may be prescribed. Steroids or immunosuppressant drugs are often used to try to control the disease. It is unclear whether these efforts meet with much success. Prevention There is no way to prevent celiac disease. However, the key to decreasing its impact on overall health is early diagnosis and strict adherence to the prescribed gluten-free diet."
+    ],
+    "expected_output": "Patients must follow a strict gluten-free diet for life. After several years on the diet, people with celiac disease have mortality rates similar to the general population, but about 10% develop a cancer of the gastrointestinal tract (carcinoma and lymphoma). A small number of patients develop refractory celiac disease, where the diet no longer seems effective. After the diet is thoroughly assessed for hidden sources of gluten, steroids or immunosuppressant drugs are often used, although it is unclear whether these efforts are very successful.",
+    "source_entry": "Celiac disease",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "59"
+    ],
+    "source_chunk_ids": [
+      "3c02eb52-8b26-4c9f-8574-e34db7bf5a4d",
+      "8c1addf3-a02e-49e2-8d80-a2c5aa8115f7"
+    ]
+  },
+  {
+    "id": "g012",
+    "query": "Can celiac disease be prevented?",
+    "ideal_context": [
+      "develop a cancer involving the gastrointestinal tract (both carcinoma and lymphoma). There are a small number of patients who develop a refractory type of celiac disease, where the GFD no longer seems effective. Once the diet has been thoroughly assessed to ensure no hidden sources of gluten are causing the problem, medications may be prescribed. Steroids or immunosuppressant drugs are often used to try to control the disease. It is unclear whether these efforts meet with much success. Prevention There is no way to prevent celiac disease. However, the key to decreasing its impact on overall health is early diagnosis and strict adherence to the prescribed gluten-free diet."
+    ],
+    "expected_output": "There is no way to prevent celiac disease. The key to decreasing its impact on overall health is early diagnosis and strict adherence to the prescribed gluten-free diet.",
+    "source_entry": "Celiac disease",
+    "question_type": "single_chunk",
+    "source_pages": [
+      "59"
+    ],
+    "source_chunk_ids": [
+      "8c1addf3-a02e-49e2-8d80-a2c5aa8115f7"
+    ]
+  },
+  {
+    "id": "g013",
+    "query": "What are the common sources of carbon monoxide?",
+    "ideal_context": [
+      "bon monoxide gas is inhaled. CO is a colorless, odorless, highly poisonous gas that is produced by incomplete combustion. It is found in automobile exhaust fumes, faulty stoves and heating systems, fires, and cigarette smoke. Other sources include woodburning stoves, kerosene heaters, improperly ventilated water heaters and gas stoves, and blocked or poorly maintained chimney flues. CO interferes with the ability of the blood to carry oxygen. The result is headache , nausea, convulsions, and finally death by asphyxiation. Description Carbon monoxide, sometimes called coal gas, has been known as a toxic substance since the third century B.C. It was used for executions and suicides in early Rome. Today it is the leading cause of accidental poisoning in the United States. According to the Journal of the American Medical Association, 1,500 Americans die each year from accidental exposure to CO, and another 2,300 from intentional exposure (suicide). An additional 10,000 people"
+    ],
+    "expected_output": "Carbon monoxide (CO) is a colorless, odorless, highly poisonous gas produced by incomplete combustion. It is found in automobile exhaust fumes, faulty stoves and heating systems, fires, and cigarette smoke. Other sources include woodburning stoves, kerosene heaters, improperly ventilated water heaters and gas stoves, and blocked or poorly maintained chimney flues.",
+    "source_entry": "Carbon monoxide poisoning",
+    "question_type": "single_chunk",
+    "source_pages": [
+      "27"
+    ],
+    "source_chunk_ids": [
+      "081d685b-f580-4a46-aa55-8cf419fefdbc"
+    ]
+  },
+  {
+    "id": "g014",
+    "query": "How does carbon monoxide interfere with the body's ability to carry oxygen?",
+    "ideal_context": [
+      "of the body. When the oxygen/hemoglobin complex reaches a muscle where it is needed, the oxygen is released. Because the oxygen binding process is reversible, hemoglobin can be used over and over again to pick up oxygen and move it throughout the body. Inhaling carbon monoxide gas interferes with this oxygen transport system. In the lungs, CO competes with oxygen to bind with the hemoglobin molecule. Hemoglobin prefers CO to oxygen and accepts it more than 200 times more readily than it accepts oxygen. Not only does the hemoglobin prefer CO, it holds on to the CO much more tightly, forming a complex called carboxyhemoglobin (COHb). As a person breathes CO contaminated air, more and more oxygen transportation sites on the hemoglobin molecules become blocked by CO. Gradually, there are fewer and fewer sites available for oxygen. All cells need oxygen to live. When they don’t get enough oxygen, cellular metabolism is disrupted and eventually cells begin to die."
+    ],
+    "expected_output": "In the lungs, CO competes with oxygen to bind with hemoglobin. Hemoglobin accepts CO more than 200 times more readily than oxygen and holds on to it much more tightly, forming a complex called carboxyhemoglobin (COHb). As more oxygen transportation sites on hemoglobin become blocked, fewer sites remain available for oxygen, so cells do not get enough oxygen, cellular metabolism is disrupted, and eventually cells begin to die.",
+    "source_entry": "Carbon monoxide poisoning",
+    "question_type": "single_chunk",
+    "source_pages": [
+      "27"
+    ],
+    "source_chunk_ids": [
+      "9e0670c2-b0e3-4a7f-a272-882acb7daf3c"
+    ]
+  },
+  {
+    "id": "g015",
+    "query": "At what carbon monoxide concentrations do symptoms and death occur?",
+    "ideal_context": [
+      "All cells need oxygen to live. When they don’t get enough oxygen, cellular metabolism is disrupted and eventually cells begin to die. The symptoms of CO poisoning and the speed with which they appear depend on the concentration of CO in the air and the rate and efficiency with which a person breathes. Heavy smokers can start off with up to 9% of their hemoglobin already bound to CO, which they regularly inhale in cigarette smoke. This makes them much more susceptible to environmental CO. The Occupational Safety and Health Administration (OSHA) has established a maximum permissible exposure level of 50 parts per million (ppm) over eight hours. With exposure to 200 ppm for two to three hours, a person begins to experience headache, fatigue, nausea, and dizziness . These symptoms correspond to 15–25% COHb in the blood. When the concentration of COHb reaches 50% or more, death results in a very short time. Emergency room physicians have the most experience",
+      "reaches 50% or more, death results in a very short time. Emergency room physicians have the most experience diagnosing and treating CO poisoning."
+    ],
+    "expected_output": "The symptoms and how fast they appear depend on the CO concentration in the air and how quickly and efficiently the person breathes. OSHA's maximum permissible exposure level is 50 parts per million (ppm) over eight hours. Exposure to 200 ppm for two to three hours causes headache, fatigue, nausea, and dizziness, corresponding to 15-25% COHb in the blood. When COHb reaches 50% or more, death results in a very short time.",
+    "source_entry": "Carbon monoxide poisoning",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "27"
+    ],
+    "source_chunk_ids": [
+      "20634c13-0c2e-41ea-97fd-cffd4f5d6bf0",
+      "6adabfa5-635c-4f31-a8f6-54a338a37bb9"
+    ]
+  },
+  {
+    "id": "g016",
+    "query": "Who is at higher risk from carbon monoxide poisoning?",
+    "ideal_context": [
+      "accidental exposure to CO, and another 2,300 from intentional exposure (suicide). An additional 10,000 people seek medical attention after exposure to CO and recover. Anyone who is exposed to CO will become sick, and the entire body is involved in CO poisoning. A developing fetus can also be poisoned if a pregnant woman breathes CO gas. Infants, people with heart or lung disease, or those with anemia may be more seriously affected. People such as underground parking garage attendants who are exposed to car exhausts in a confined area are more likely to be poisoned by CO. Firemen also run a higher risk of inhaling CO. Causes and symptoms Normally when a person breathes fresh air into the lungs, the oxygen in the air binds with a molecule called hemoglobin (Hb) that is found in red blood cells. This allows oxygen to be moved from the lungs to every part of the body. When the oxygen/hemoglobin complex reaches a muscle where it is needed, the oxygen is",
+      "All cells need oxygen to live. When they don’t get enough oxygen, cellular metabolism is disrupted and eventually cells begin to die. The symptoms of CO poisoning and the speed with which they appear depend on the concentration of CO in the air and the rate and efficiency with which a person breathes. Heavy smokers can start off with up to 9% of their hemoglobin already bound to CO, which they regularly inhale in cigarette smoke. This makes them much more susceptible to environmental CO. The Occupational Safety and Health Administration (OSHA) has established a maximum permissible exposure level of 50 parts per million (ppm) over eight hours. With exposure to 200 ppm for two to three hours, a person begins to experience headache, fatigue, nausea, and dizziness . These symptoms correspond to 15–25% COHb in the blood. When the concentration of COHb reaches 50% or more, death results in a very short time. Emergency room physicians have the most experience"
+    ],
+    "expected_output": "Anyone exposed to CO will become sick, and a developing fetus can be poisoned if a pregnant woman breathes CO. Infants, people with heart or lung disease, and people with anemia may be more seriously affected. People exposed to car exhaust in confined areas, such as underground parking garage attendants, are more likely to be poisoned, and firemen also run a higher risk. Heavy smokers can start with up to 9% of their hemoglobin already bound to CO, which makes them more susceptible to environmental CO.",
+    "source_entry": "Carbon monoxide poisoning",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "27"
+    ],
+    "source_chunk_ids": [
+      "649986b7-effe-4cbd-98a6-49e69357e6b2",
+      "20634c13-0c2e-41ea-97fd-cffd4f5d6bf0"
+    ]
+  },
+  {
+    "id": "g017",
+    "query": "What are the symptoms of acute and chronic carbon monoxide poisoning?",
+    "ideal_context": [
+      "The symptoms of CO poisoning in order of increasing severity include: • headache • shortness of breath • dizziness • fatigue • mental confusion and difficulty thinking • loss of fine hand-eye coordination • nausea and vomiting • rapid heart rate • hallucinations • inability to execute voluntary movements accurately • collapse • lowered body temperature (hypothermia) • coma • convulsions • seriously low blood pressure • cardiac and respiratory failure • death In some cases, the skin, mucous membranes, and nails of a person with CO poisoning are cherry red or bright pink. Because the color change doesn’t always occur, it is an unreliable symptom to rely on for diagnosis. Although most CO poisoning is acute, or sudden, it is possible to suffer from chronic CO poisoning. This condition exists when a person is exposed to low levels of the gas over a period of days to months. Symptoms are often vague and include (in order of frequency) fatigue, headache,",
+      "over a period of days to months. Symptoms are often vague and include (in order of frequency) fatigue, headache, dizziness, sleep disturbances, cardiac symptoms, apathy, nausea, and memory disturbances. Little is known about chronic CO poisoning, and it is often misdiagnosed. Diagnosis The main reason to suspect CO poisoning is evidence that fuel is being burned in a confined area, for example a car running inside a closed garage, a charcoal grill burning indoors, or an unvented kerosene heater in a workshop. Under these circumstances, one or more persons"
+    ],
+    "expected_output": "In order of increasing severity, acute CO poisoning symptoms include headache, shortness of breath, dizziness, fatigue, mental confusion, loss of fine hand-eye coordination, nausea and vomiting, rapid heart rate, hallucinations, inability to execute voluntary movements accurately, collapse, hypothermia, coma, convulsions, seriously low blood pressure, cardiac and respiratory failure, and death. The skin, mucous membranes, and nails are sometimes cherry red or bright pink, but this is unreliable for diagnosis. Chronic CO poisoning comes from exposure to low levels over days to months and causes vague symptoms, in order of frequency fatigue, headache, dizziness, sleep disturbances, cardiac symptoms, apathy, nausea, and memory disturbances; little is known about it and it is often misdiagnosed.",
+    "source_entry": "Carbon monoxide poisoning",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "28"
+    ],
+    "source_chunk_ids": [
+      "0d1a67e6-5489-49ae-b028-37a58e990409",
+      "83b96947-97b7-4541-a916-8fbec1b281b7"
+    ]
+  },
+  {
+    "id": "g018",
+    "query": "How is carbon monoxide poisoning diagnosed?",
+    "ideal_context": [
+      "over a period of days to months. Symptoms are often vague and include (in order of frequency) fatigue, headache, dizziness, sleep disturbances, cardiac symptoms, apathy, nausea, and memory disturbances. Little is known about chronic CO poisoning, and it is often misdiagnosed. Diagnosis The main reason to suspect CO poisoning is evidence that fuel is being burned in a confined area, for example a car running inside a closed garage, a charcoal grill burning indoors, or an unvented kerosene heater in a workshop. Under these circumstances, one or more persons",
+      "ing indoors, or an unvented kerosene heater in a workshop. Under these circumstances, one or more persons suffering from the symptoms listed above strongly suggests CO poisoning. In the absence of some concrete reason to suspect CO poisoning, the disorder is often misdiagnosed as migraine headache , stroke, psychiatric illness, food poisoning, alcohol poisoning, or heart disease. Concrete confirmation of CO poisoning comes from a carboxyhemoglobin test. This blood test measures the amount of CO that is bound to hemoglobin in the body. Blood is drawn as soon after suspected exposure to CO as possible. Other tests that are useful in determining the extent of CO poisoning include measurement of other arterial blood gases and pH; a complete blood count ; measurement of other blood components such as sodium, potassium, bicarbonate, urea nitrogen, and lactic acid; an electrocardiogram (ECG); and a chest x ray. Treatment Immediate treatment for CO poisoning is to remove"
+    ],
+    "expected_output": "CO poisoning is suspected when fuel is being burned in a confined area, such as a car running in a closed garage, a charcoal grill burning indoors, or an unvented kerosene heater in a workshop, and people there have the symptoms. Without a concrete reason to suspect it, it is often misdiagnosed as migraine headache, stroke, psychiatric illness, food poisoning, alcohol poisoning, or heart disease. Confirmation comes from a carboxyhemoglobin blood test, drawn as soon after suspected exposure as possible. Other useful tests include arterial blood gases and pH, a complete blood count, measurement of blood components such as sodium, potassium, bicarbonate, urea nitrogen, and lactic acid, an electrocardiogram, and a chest x ray.",
+    "source_entry": "Carbon monoxide poisoning",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "28"
+    ],
+    "source_chunk_ids": [
+      "83b96947-97b7-4541-a916-8fbec1b281b7",
+      "0e454198-308f-4487-9eae-06d2cbca694f"
+    ]
+  },
+  {
+    "id": "g019",
+    "query": "How is carbon monoxide poisoning treated, including severe cases?",
+    "ideal_context": [
+      "trocardiogram (ECG); and a chest x ray. Treatment Immediate treatment for CO poisoning is to remove the victim from the source of carbon monoxide gas and get him or her into fresh air. If the victim is not breathing and has no pulse, cardiopulmonary resuscitation (CPR) should be started. Depending on the severity of the poisoning, 100% oxygen may be given with a tight fitting mask as soon as it is available. Taken with other symptoms of CO poisoning, COHb levels of over 25% in healthy individuals, over 15% in patients with a history of heart or lung disease, and over 10% in pregnant women usually indicate the need for hospitalization. In the hospital, fluids and electrolytes are given to correct any imbalances that have arisen from the breakdown of cellular metabolism. In severe cases of CO poisoning, patients are given hyperbaric oxygen therapy. This treatment involves placing the patient in a chamber breathing 100% oxygen at a pressure of more than one atmosphere (the normal pres-",
+      "ing the patient in a chamber breathing 100% oxygen at a pressure of more than one atmosphere (the normal pressure the atmosphere exerts at sea level). The increased pressure forces more oxygen into the blood. Hyperbaric facilities are specialized, and are usually available only at larger hospitals. Prognosis The speed and degree of recovery from CO poisoning depends on the length and duration of exposure to"
+    ],
+    "expected_output": "Immediate treatment is to remove the victim from the source of CO and get them into fresh air, starting CPR if the person is not breathing and has no pulse. Depending on severity, 100% oxygen may be given with a tight fitting mask. Along with other symptoms, COHb levels over 25% in healthy individuals, over 15% in people with heart or lung disease, and over 10% in pregnant women usually indicate the need for hospitalization, where fluids and electrolytes are given to correct imbalances. Severe cases receive hyperbaric oxygen therapy, in which the patient breathes 100% oxygen in a chamber at more than one atmosphere of pressure, forcing more oxygen into the blood; this is usually available only at larger hospitals.",
+    "source_entry": "Carbon monoxide poisoning",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "28"
+    ],
+    "source_chunk_ids": [
+      "0bd2cc37-671f-44b0-b6df-05adb03c727b",
+      "19968031-817e-4e16-ba28-07e526f9f221"
+    ]
+  },
+  {
+    "id": "g020",
+    "query": "How quickly is carbon monoxide cleared from the body under different conditions, and what lingering effects can remain?",
+    "ideal_context": [
+      "the gas. The half-life of CO in normal room air is four to five hours. This means that, in four to five hours, half of the CO bound to hemoglobin will be replaced with oxygen. At normal atmospheric pressures, but breathing 100% oxygen, the half-life for the elimination of CO from the body is 50-70 minutes. In hyperbaric therapy at three atmospheres of pressure, the half-life is reduced to 20-25 minutes. Although the symptoms of CO poisoning may subside in a few hours, some patients show memory problems, fatigue, confusion, and mood changes for two to four weeks after their exposure to the gas. Prevention Carbon monoxide poisoning is preventable. Particular care should be paid to situations where fuel is burned in a confined area. Portable and permanently installed carbon monoxide detectors that sound a warning similar to smoke detectors are available for under $50. Specific actions that will prevent CO poisoning include: • stop smoking. Smokers have less tolerance to environ-"
+    ],
+    "expected_output": "The half-life of CO in normal room air is four to five hours. While breathing 100% oxygen at normal atmospheric pressure, the half-life is 50-70 minutes, and in hyperbaric therapy at three atmospheres of pressure it is reduced to 20-25 minutes. Although symptoms may subside within a few hours, some patients have memory problems, fatigue, confusion, and mood changes for two to four weeks after exposure.",
+    "source_entry": "Carbon monoxide poisoning",
+    "question_type": "single_chunk",
+    "source_pages": [
+      "29"
+    ],
+    "source_chunk_ids": [
+      "145d4bbd-af96-48d5-8e8a-f2caa93005a9"
+    ]
+  },
+  {
+    "id": "g021",
+    "query": "How can carbon monoxide poisoning be prevented?",
+    "ideal_context": [
+      "the gas. The half-life of CO in normal room air is four to five hours. This means that, in four to five hours, half of the CO bound to hemoglobin will be replaced with oxygen. At normal atmospheric pressures, but breathing 100% oxygen, the half-life for the elimination of CO from the body is 50-70 minutes. In hyperbaric therapy at three atmospheres of pressure, the half-life is reduced to 20-25 minutes. Although the symptoms of CO poisoning may subside in a few hours, some patients show memory problems, fatigue, confusion, and mood changes for two to four weeks after their exposure to the gas. Prevention Carbon monoxide poisoning is preventable. Particular care should be paid to situations where fuel is burned in a confined area. Portable and permanently installed carbon monoxide detectors that sound a warning similar to smoke detectors are available for under $50. Specific actions that will prevent CO poisoning include: • stop smoking. Smokers have less tolerance to environ-",
+      "actions that will prevent CO poisoning include: • stop smoking. Smokers have less tolerance to environmental CO • have heating systems and appliances installed by a qualified contractor to assure that they are properly vented and meet local building codes • inspect and properly maintain heating systems, chimneys, and appliances • do not use a gas oven or stove to heat the home • do not burn charcoal indoors • make sure there is good ventilation if using a kerosene heater indoors • do not leave cars or trucks running inside the garage • keep car windows rolled up when stuck in heavy traffic, especially if inside a tunnel"
+    ],
+    "expected_output": "CO poisoning is preventable, especially where fuel is burned in a confined area. Portable and permanently installed CO detectors that sound a warning like smoke detectors are available for under $50. Specific actions include stopping smoking, having heating systems and appliances installed by a qualified contractor so they are properly vented and meet local codes, inspecting and maintaining heating systems, chimneys, and appliances, not using a gas oven or stove to heat the home, not burning charcoal indoors, ensuring good ventilation when using a kerosene heater indoors, not leaving cars or trucks running inside the garage, and keeping car windows rolled up in heavy traffic, especially inside a tunnel.",
+    "source_entry": "Carbon monoxide poisoning",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "29"
+    ],
+    "source_chunk_ids": [
+      "145d4bbd-af96-48d5-8e8a-f2caa93005a9",
+      "28cb7b29-62db-4854-ad1a-22645f2dc36f"
+    ]
+  },
+  {
+    "id": "g022",
+    "query": "How is cholera transmitted?",
+    "ideal_context": [
+      "Cholera Definition Cholera is an acute illness characterized by watery diarrhea that is caused by the bacterium Vibrio cholerae . Cholera is spread by eating food or drinking water contaminated with the bacteria. Although cholera was a public health problem in the United States and Europe a hundred years ago, modern sanitation and the treatment of drinking water have virtually eliminated the disease in developed countries. In third world countries, however, cholera is still common. Description Cholera is spread by eating food or drinking water that has been contaminated with cholera bacteria. Contamination usually occurs when human feces from a person who has the disease seeps into a community water supply. Fruits and vegetables can also be contaminated in areas where crops are fertilized with human feces. Cholera bacteria also live in warm, brackish water and can infect persons who eat raw or undercooked seafood",
+      "Cholera bacteria also live in warm, brackish water and can infect persons who eat raw or undercooked seafood obtained from such waters. Cholera is rarely transmitted directly from one person to another. Cholera often occurs in outbreaks or epidemics. The World Health Organization (WHO) estimates that during any cholera epidemic, approximately 0.2–1% of the local population will contract the disease. Anyone can get cholera, but infants, children, and the elderly are more likely to die from the disease because they become dehydrated faster than adults. There is no particular season in which cholera is more likely to occur. Because of an extensive system of sewage and water treatment in the United States, Canada, Europe, Japan, and Australia, cholera is generally not a concern for visitors and residents of these countries. People visiting or living in other parts of the world, particularly on the Indian subcontinent and in parts of Africa and South Ameri-"
+    ],
+    "expected_output": "Cholera, caused by the bacterium Vibrio cholerae, is spread by eating food or drinking water contaminated with the bacteria. Contamination usually occurs when human feces from an infected person seeps into a community water supply, and fruits and vegetables can be contaminated where crops are fertilized with human feces. The bacteria also live in warm, brackish water and can infect people who eat raw or undercooked seafood from such waters. Cholera is rarely transmitted directly from one person to another.",
+    "source_entry": "Cholera",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "157"
+    ],
+    "source_chunk_ids": [
+      "f5d90eea-6d3e-41a8-ba6c-a99aa575d08e",
+      "374c80d5-35e4-4c2b-be5e-a473832582af"
+    ]
+  },
+  {
+    "id": "g023",
+    "query": "Why do most cholera bacteria die in the stomach, and how does an infection cause watery diarrhea?",
+    "ideal_context": [
+      "living in other parts of the world, particularly on the Indian subcontinent and in parts of Africa and South America, should be aware of the potential for contracting cholera and practice prevention. Fortunately, the disease is both preventable and treatable. Causes and symptoms Because V. cholerae bacteria are sensitive to acid, most cholera-causing bacteria die in the acidic environment of the stomach. However, when a person has ingested food or water containing large amounts of cholera bacteria, some will survive to infect the intestines. As would be expected, antacid usage or the use of any medication that blocks acid production in the stomach would allow more bacteria to survive and cause infection. In the small intestine, the rapidly multiplying bacteria produce a toxin that causes a large volume of water and electrolytes to be secreted into the bowels and then to be abruptly eliminated as watery diarrhea. Vomiting",
+      "and electrolytes to be secreted into the bowels and then to be abruptly eliminated as watery diarrhea. Vomiting may also occur. Symptoms begin to appear between one and three days after the contaminated food or water has been ingested. Most cases of cholera are mild, but about one in 20 patients experience severe, potentially life-threatening symptoms. In severe cases, fluids can be lost through diarrhea and vomiting at the rate of one quart per hour. This can produce a dangerous state of dehydration unless the lost fluids and electrolytes are rapidly replaced. Signs of dehydration include intense thirst, little or no urine output, dry skin and mouth, an absence of tears, glassy or sunken eyes, muscle cramps, weakness, and rapid heart rate. The soft spot on an infant’s head will appear to be sunken or drawn in. Dehydration occurs most rapidly in the very young and the very old because they have fewer fluid reserves. A doctor should be consulted"
+    ],
+    "expected_output": "V. cholerae bacteria are sensitive to acid, so most die in the acidic stomach. When a person ingests large amounts of bacteria, some survive to infect the intestines, and antacids or any medication that blocks stomach acid production allow more bacteria to survive. In the small intestine the rapidly multiplying bacteria produce a toxin that causes a large volume of water and electrolytes to be secreted into the bowels and abruptly eliminated as watery diarrhea. Vomiting may also occur, and symptoms begin one to three days after ingesting the contaminated food or water.",
+    "source_entry": "Cholera",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "157"
+    ],
+    "source_chunk_ids": [
+      "338a5188-f442-4056-b4e2-8fcadee8218a",
+      "283431b9-d6cf-44d9-b485-9a008954e3aa"
+    ]
+  },
+  {
+    "id": "g024",
+    "query": "What are the signs of severe dehydration in cholera and why is it dangerous?",
+    "ideal_context": [
+      "and electrolytes to be secreted into the bowels and then to be abruptly eliminated as watery diarrhea. Vomiting may also occur. Symptoms begin to appear between one and three days after the contaminated food or water has been ingested. Most cases of cholera are mild, but about one in 20 patients experience severe, potentially life-threatening symptoms. In severe cases, fluids can be lost through diarrhea and vomiting at the rate of one quart per hour. This can produce a dangerous state of dehydration unless the lost fluids and electrolytes are rapidly replaced. Signs of dehydration include intense thirst, little or no urine output, dry skin and mouth, an absence of tears, glassy or sunken eyes, muscle cramps, weakness, and rapid heart rate. The soft spot on an infant’s head will appear to be sunken or drawn in. Dehydration occurs most rapidly in the very young and the very old because they have fewer fluid reserves. A doctor should be consulted",
+      "rapidly in the very young and the very old because they have fewer fluid reserves. A doctor should be consulted immediately any time signs of severe dehydration occur. Immediate replacement of the lost fluids and electrolytes is necessary to prevent kidney failure,coma, and death. Diagnosis Rapid diagnosis of cholera can be made by examining a fresh stool sample under the microscope for the"
+    ],
+    "expected_output": "Most cholera cases are mild, but about one in 20 patients have severe, potentially life-threatening symptoms, losing fluids through diarrhea and vomiting at up to one quart per hour. Signs of dehydration include intense thirst, little or no urine output, dry skin and mouth, absence of tears, glassy or sunken eyes, muscle cramps, weakness, and rapid heart rate, and an infant's soft spot appears sunken. Dehydration occurs most rapidly in the very young and very old because they have fewer fluid reserves. Without immediate replacement of lost fluids and electrolytes, kidney failure, coma, and death can result.",
+    "source_entry": "Cholera",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "157"
+    ],
+    "source_chunk_ids": [
+      "283431b9-d6cf-44d9-b485-9a008954e3aa",
+      "43f50c13-343e-4059-9a6d-3ebb363bd1cd"
+    ]
+  },
+  {
+    "id": "g025",
+    "query": "How is cholera treated?",
+    "ideal_context": [
+      "presence of V. cholerae bacteria. Cholera can also be diagnosed by culturing a stool sample in the laboratory to isolate the cholera-causing bacteria. In addition, a blood test may reveal the presence of antibodies against the cholera bacteria. In areas where cholera occurs often, however, patients are usually treated for diarrhea and vomiting symptoms as if they had cholera without laboratory confirmation. Treatment The key to treating cholera lies in preventing dehydration by replacing the fluids and electrolytes lost through diarrhea and vomiting. The discovery that rehydration can be accomplished orally revolutionized the treatment of cholera and other, similar diseases by making this simple, cost-effective treatment widely available throughout the world. The World Health Organization has developed an inexpensive oral replacement fluid containing appropriate amounts of water, sugar, and salts that is used worldwide. In cases of severe dehydration,",
+      "taining appropriate amounts of water, sugar, and salts that is used worldwide. In cases of severe dehydration, replacement fluids must be given intravenously. Patients should be encouraged to drink when they can keep liquids down and eat when their appetite returns. Recovery generally takes three to six days. Adults may be given the antibiotic tetracycline to shorten the duration of the illness and reduce fluid loss. The World Health Organization recommends this antibiotic treatment only in cases of severe dehydration. If antibiotics are overused, the cholera bacteria organism may become resistant to the drug, making the antibiotic ineffective in treating even severe cases of cholera. Tetracycline is not given to children whose permanent teeth",
+      "have not come in because it can cause the teeth to become permanently discolored. Prognosis Today, cholera is a very treatable disease. Patients with milder cases of cholera usually recover on their own in three to six days without additional complications. They may eliminate the bacteria in their feces for up to two weeks. Chronic carriers of the disease are rare. With prompt fluid and electrolyte replacement, the death rate in patients with severe cholera is less than 1%. Untreated,"
+    ],
+    "expected_output": "The key to treating cholera is preventing dehydration by replacing the fluids and electrolytes lost through diarrhea and vomiting. Oral rehydration with the inexpensive World Health Organization fluid containing water, sugar, and salts is used worldwide, while severe dehydration requires intravenous replacement fluids. Recovery generally takes three to six days. Adults may be given the antibiotic tetracycline to shorten the illness and reduce fluid loss, but WHO recommends it only for severe dehydration because overuse can make the bacteria resistant. Tetracycline is not given to children whose permanent teeth have not come in, because it can permanently discolor them.",
+    "source_entry": "Cholera",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "158"
+    ],
+    "source_chunk_ids": [
+      "250aedc0-ccb2-41f1-b35a-be6df74402f6",
+      "add684c3-b66f-461c-a352-7a29f5eabca2",
+      "a840432a-5890-452a-9dd8-4ad0b6ffce3a"
+    ]
+  },
+  {
+    "id": "g026",
+    "query": "What is the prognosis for cholera with and without prompt treatment?",
+    "ideal_context": [
+      "have not come in because it can cause the teeth to become permanently discolored. Prognosis Today, cholera is a very treatable disease. Patients with milder cases of cholera usually recover on their own in three to six days without additional complications. They may eliminate the bacteria in their feces for up to two weeks. Chronic carriers of the disease are rare. With prompt fluid and electrolyte replacement, the death rate in patients with severe cholera is less than 1%. Untreated,",
+      "prompt fluid and electrolyte replacement, the death rate in patients with severe cholera is less than 1%. Untreated, the death rate can be greater than 50%. The difficulty in treating severe cholera is not in knowing how to treat it, but in getting medical care to ill people in underdeveloped areas of the world where medical resources are limited. Prevention The best form of cholera prevention is to establish good sanitation and waste treatment systems. In the absence of adequate sewage treatment, the following guidelines should be followed to reduce the possibility of infection: • Boil it. Drink and brush teeth only with water that has been boiled or treated with chlorine or iodine tablets. Safe drinks include coffee and tea made with boiling water or carbonated bottled water and carbonated soft drinks. • Cook it. Eat only thoroughly cooked foods, and eat them while they are still hot. Avoid eating food from street vendors."
+    ],
+    "expected_output": "Cholera is very treatable today. Milder cases usually recover on their own in three to six days without complications, though the bacteria may be eliminated in feces for up to two weeks, and chronic carriers are rare. With prompt fluid and electrolyte replacement, the death rate in severe cholera is less than 1%, while untreated it can be greater than 50%. The difficulty is not knowing how to treat it but getting medical care to ill people in underdeveloped areas with limited medical resources.",
+    "source_entry": "Cholera",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "158"
+    ],
+    "source_chunk_ids": [
+      "a840432a-5890-452a-9dd8-4ad0b6ffce3a",
+      "bb1a4796-e170-4fc9-a705-30a557351de2"
+    ]
+  },
+  {
+    "id": "g027",
+    "query": "How can cholera be prevented, and how effective is the cholera vaccine?",
+    "ideal_context": [
+      "prompt fluid and electrolyte replacement, the death rate in patients with severe cholera is less than 1%. Untreated, the death rate can be greater than 50%. The difficulty in treating severe cholera is not in knowing how to treat it, but in getting medical care to ill people in underdeveloped areas of the world where medical resources are limited. Prevention The best form of cholera prevention is to establish good sanitation and waste treatment systems. In the absence of adequate sewage treatment, the following guidelines should be followed to reduce the possibility of infection: • Boil it. Drink and brush teeth only with water that has been boiled or treated with chlorine or iodine tablets. Safe drinks include coffee and tea made with boiling water or carbonated bottled water and carbonated soft drinks. • Cook it. Eat only thoroughly cooked foods, and eat them while they are still hot. Avoid eating food from street vendors.",
+      "• Cook it. Eat only thoroughly cooked foods, and eat them while they are still hot. Avoid eating food from street vendors. • Peel it. Eat only fruit or nuts with a thick, intact skin or shell that is removed immediately before eating. • Forget it. Do not eat raw foods such as oysters or ceviche. Avoid salads and raw vegetables. Do not use untreated ice cubes in otherwise safe drinks. • Stay out of it. Do not swim or fish in polluted water. A cholera vaccine exists that can be given to travelers and residents of areas where cholera is known to be active, but the vaccine is not highly effective. It provides only 25–50% immunity, and then only for a period of about six months. The vaccine is never given to infants under six months of age. The United States Centers for Disease Control and Prevention do not currently recommend cholera vaccination for travelers. Residents of cholera-plagued areas should discuss the value of the vaccine with their doctor."
+    ],
+    "expected_output": "The best prevention is good sanitation and waste treatment systems. Without adequate sewage treatment, people should boil it (drink and brush teeth only with boiled or chlorine- or iodine-treated water), cook it (eat only thoroughly cooked, hot food and avoid street vendors), peel it (eat only fruit or nuts with thick intact skin or shell), forget it (avoid raw foods such as oysters or ceviche, salads, raw vegetables, and untreated ice cubes), and stay out of polluted water. A vaccine exists but is not highly effective, providing only 25-50% immunity for about six months, and is never given to infants under six months. The U.S. CDC does not currently recommend it for travelers, and residents of cholera-plagued areas should discuss it with their doctor.",
+    "source_entry": "Cholera",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "158"
+    ],
+    "source_chunk_ids": [
+      "bb1a4796-e170-4fc9-a705-30a557351de2",
+      "6bfed39a-6be5-42dc-abf1-9a73fe882761"
+    ]
+  },
+  {
+    "id": "g028",
+    "query": "What is diabetes mellitus, what are its main symptoms, and what complications can it cause?",
+    "ideal_context": [
+      "Diabetes mellitus Definition Diabetes mellitus is a condition in which the pancreas no longer produces enough insulin or when cells stop responding to the insulin that is produced, so that",
+      "glucose in the blood cannot be absorbed into the cells of the body. Symptoms include frequent urination, lethargy, excessive thirst, and hunger. The treatment includes changes in diet, oral medications, and in some cases, daily injections of insulin. Description Diabetes mellitus is a chronic disease that causes serious health complications including renal (kidney) failure, heart disease, stroke, and blindness. Approximately 14 million Americans (about 5% of the population) have diabetes. Unfortunately, as many as one-half are unaware that they have it. Background Every cell in the human body needs energy in order to function. The body’s primary energy source is glucose, a simple sugar resulting from the digestion of foods containing carbohydrates (sugars and starches). Glucose from the digested food circulates in the blood as a ready energy source for any cells that need it. Insulin is a hormone or chemical produced by cells in the pancreas, an organ located behind the stomach."
+    ],
+    "expected_output": "Diabetes mellitus is a condition in which the pancreas no longer produces enough insulin or cells stop responding to the insulin that is produced, so glucose in the blood cannot be absorbed into the cells. Symptoms include frequent urination, lethargy, excessive thirst, and hunger. It is a chronic disease that causes serious complications including renal (kidney) failure, heart disease, stroke, and blindness. Approximately 14 million Americans (about 5% of the population) have diabetes, and as many as one-half are unaware they have it.",
+    "source_entry": "Diabetes mellitus",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "422",
+      "423"
+    ],
+    "source_chunk_ids": [
+      "bf0f5c01-a00a-4ec6-9f93-fcba808c4825",
+      "bdf0ccb1-6849-4c18-9c92-1f3ddaf7ea3b"
+    ]
+  },
+  {
+    "id": "g029",
+    "query": "How does insulin work, and what happens in the body when there is not enough of it?",
+    "ideal_context": [
+      "glucose in the blood cannot be absorbed into the cells of the body. Symptoms include frequent urination, lethargy, excessive thirst, and hunger. The treatment includes changes in diet, oral medications, and in some cases, daily injections of insulin. Description Diabetes mellitus is a chronic disease that causes serious health complications including renal (kidney) failure, heart disease, stroke, and blindness. Approximately 14 million Americans (about 5% of the population) have diabetes. Unfortunately, as many as one-half are unaware that they have it. Background Every cell in the human body needs energy in order to function. The body’s primary energy source is glucose, a simple sugar resulting from the digestion of foods containing carbohydrates (sugars and starches). Glucose from the digested food circulates in the blood as a ready energy source for any cells that need it. Insulin is a hormone or chemical produced by cells in the pancreas, an organ located behind the stomach.",
+      "Insulin is a hormone or chemical produced by cells in the pancreas, an organ located behind the stomach. Insulin bonds to a receptor site on the outside of cell and acts like a key to open a doorway into the cell through which glucose can enter. Some of the glucose can be converted to concentrated energy sources like glycogen or fatty acids and saved for later use. When there is not enough insulin produced or when the doorway no longer recognizes the insulin key, glucose stays in the blood rather entering the cells. The body will attempt to dilute the high level of glucose in the blood, a condition called hyperglycemia, by drawing water out of the cells and into the bloodstream in an effort to dilute the sugar and excrete it in the urine. It is not unusual for people with undiagnosed diabetes to be constantly thirsty, drink large quantities of water, and urinate frequently as their bodies try to get rid of the extra glucose. This creates high levels of glucose in the urine.",
+      "water, and urinate frequently as their bodies try to get rid of the extra glucose. This creates high levels of glucose in the urine. At the same time that the body is trying to get rid of glucose from the blood, the cells are starving for glucose and sending signals to the body to eat more food, thus making patients extremely hungry. To provide energy for the starving cells, the body also tries to convert fats and proteins to glucose. The breakdown of fats and proteins for energy causes acid compounds called ketones to form in the blood. Ketones will also be excreted in the urine. As ketones build up in the blood, a condition called ketoacidosis can occur. This condition can be life threatening if left untreated, leading to coma and death. Types of diabetes mellitus Type I diabetes, sometimes called juvenile diabetes, begins most commonly in childhood or adolescence. In this form of diabetes, the body produces little or no"
+    ],
+    "expected_output": "Glucose, a simple sugar from digested carbohydrates, is the body's primary energy source, and insulin is a hormone produced by cells in the pancreas that acts like a key to let glucose enter cells. When there is not enough insulin or cells no longer recognize it, glucose stays in the blood (hyperglycemia). The body tries to dilute and excrete it by drawing water out of cells, causing constant thirst, heavy drinking, and frequent urination with glucose in the urine. Meanwhile starving cells signal for more food, making patients extremely hungry, and the body breaks down fats and proteins for energy, forming acid compounds called ketones in the blood. A buildup of ketones can cause ketoacidosis, which can be life threatening and lead to coma and death if untreated.",
+    "source_entry": "Diabetes mellitus",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "423"
+    ],
+    "source_chunk_ids": [
+      "bdf0ccb1-6849-4c18-9c92-1f3ddaf7ea3b",
+      "08769cf2-1ab1-437b-a78d-b5808ce6a796",
+      "c1c4cfef-898a-4b9a-b45d-612b69e10730"
+    ]
+  },
+  {
+    "id": "g030",
+    "query": "What is the difference between Type I and Type II diabetes?",
+    "ideal_context": [
+      "begins most commonly in childhood or adolescence. In this form of diabetes, the body produces little or no insulin. It is characterized by a sudden onset and occurs more frequently in populations descended from Northern European countries (Finland, Scotland, Scandinavia) than in those from Southern European countries, the Middle East, or Asia. In the United States, approximately three people in 1,000 develop Type I diabetes. This form is also called insulin-dependent diabetes because people who develop this type need to have daily injections of insulin. Brittle diabetics are a subgroup of Type I where patients have frequent and rapid swings of blood sugar levels between hyperglycemia (a condition where there is too much glucose or sugar in the blood) and hypoglycemia (a condition where there is abnormally low levels of glucose or sugar in the blood). These patients may require several injections of different types of insulin",
+      "els of glucose or sugar in the blood). These patients may require several injections of different types of insulin during the day to keep the blood sugar level within a fairly normal range. The more common form of diabetes, Type II, occurs in approximately 3–5% of Americans under 50 years of age, and increases to 10–15% in those over 50. More than 90% of the diabetics in the United States are Type II diabetics. Sometimes called age-onset or adult-onset diabetes, this form of diabetes occurs most often in people who are overweight and who do not exercise . It is also more common in people of Native American, Hispanic, and African-American descent. People who have migrated to Western cultures from East India, Japan, and Australian Aboriginal cultures are also more likely to develop Type II diabetes than those who remain in their original countries. Type II is considered a milder form of diabetes because of its slow onset (sometimes developing over the",
+      "nal countries. Type II is considered a milder form of diabetes because of its slow onset (sometimes developing over the course of several years) and because it can usually be controlled with diet and oral medication. The consequences of uncontrolled and untreated Type II diabetes, however, are the just as serious as those for Type I. This form is also called noninsulin-dependent diabetes, a term that is somewhat misleading. Many people with Type II diabetes can control the condition with diet and oral medications, however, insulin injections are sometimes necessary if treatment with diet and oral medication is not working. Another form of diabetes called gestational diabetes can develop during pregnancy and generally resolves after the baby is delivered. This diabetic condition develops during the second or third trimester of pregnancy in about 2% of pregnancies. The condition is usually treated by diet, however, insulin injections may",
+      "be required. These women who have diabetes during pregnancy are at higher risk for developing Type II diabetes within 5–10 years. Diabetes can also develop as a result of pancreatic disease, alcoholism , malnutrition , or other severe illnesses that stress the body. Causes and symptoms Causes The causes of diabetes mellitus are unclear, however, there seem to be both hereditary (genetic factors passed on in families) and environmental factors involved. Research has shown that some people who develop diabetes have common genetic markers. In Type I diabetes, the immune system, the body’s defense system against infection, is believed to be triggered by a virus or another microorganism to destroy the cells in the pancreas that produce insulin. In Type II diabetes, age, obesity, and family history of diabetes play a roll. In Type II diabetes, the pancreas may produce enough insulin, however, cells have become resistant to the insulin produced and it may not work as effectively.",
+      "enough insulin, however, cells have become resistant to the insulin produced and it may not work as effectively. Symptoms of Type II diabetes can begin so gradually that a person may not know that they have it. Early signs are lethargy extreme thirst, and frequent urination. Other symptoms may include sudden weight loss, slow wound healing, urinary tract infections, gum disease, or blurred vision. It is not unusual for Type II diabetes to be detected while a patient is seeing a doctor about another health concern that is actually being caused by the yet undiagnosed diabetes. Individuals who are at high risk of developing Type II diabetes mellitus include people who: • are obese (more than 20% above their ideal body weight) • have a relative with diabetes mellitus • belong to a high-risk ethnic population (African-American, Native American, Hispanic, or Native Hawaiian) • have been diagnosed with gestational diabetes or have delivered a baby weighing more than 9 lbs (4 kg)"
+    ],
+    "expected_output": "Type I diabetes, also called juvenile or insulin-dependent diabetes, begins most commonly in childhood or adolescence with a sudden onset. The body produces little or no insulin, so daily insulin injections are needed, and the immune system is believed to be triggered by a virus or other microorganism to destroy the insulin-producing pancreatic cells. Type II, also called age-onset or adult-onset diabetes, is the more common form, accounting for more than 90% of U.S. diabetics, and occurs most often in people who are overweight and do not exercise. It has a slow onset and can usually be controlled with diet and oral medication, though insulin injections are sometimes needed, and its consequences when uncontrolled are just as serious as Type I. In Type II, age, obesity, and family history play a role, and the pancreas may produce enough insulin but cells have become resistant to it.",
+    "source_entry": "Diabetes mellitus",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "423",
+      "424"
+    ],
+    "source_chunk_ids": [
+      "cb30b055-c556-4b94-89ba-b07dd64145be",
+      "9d78c99f-0962-461b-a99b-7c5e7425a13e",
+      "8294446d-71a1-479d-9f0a-93ffe02998d5",
+      "4638e54a-1987-44b8-9c74-f96d90659449",
+      "1913907e-bd44-40ae-834f-f15f796b0af1"
+    ]
+  },
+  {
+    "id": "g031",
+    "query": "What is gestational diabetes?",
+    "ideal_context": [
+      "nal countries. Type II is considered a milder form of diabetes because of its slow onset (sometimes developing over the course of several years) and because it can usually be controlled with diet and oral medication. The consequences of uncontrolled and untreated Type II diabetes, however, are the just as serious as those for Type I. This form is also called noninsulin-dependent diabetes, a term that is somewhat misleading. Many people with Type II diabetes can control the condition with diet and oral medications, however, insulin injections are sometimes necessary if treatment with diet and oral medication is not working. Another form of diabetes called gestational diabetes can develop during pregnancy and generally resolves after the baby is delivered. This diabetic condition develops during the second or third trimester of pregnancy in about 2% of pregnancies. The condition is usually treated by diet, however, insulin injections may",
+      "be required. These women who have diabetes during pregnancy are at higher risk for developing Type II diabetes within 5–10 years. Diabetes can also develop as a result of pancreatic disease, alcoholism , malnutrition , or other severe illnesses that stress the body. Causes and symptoms Causes The causes of diabetes mellitus are unclear, however, there seem to be both hereditary (genetic factors passed on in families) and environmental factors involved. Research has shown that some people who develop diabetes have common genetic markers. In Type I diabetes, the immune system, the body’s defense system against infection, is believed to be triggered by a virus or another microorganism to destroy the cells in the pancreas that produce insulin. In Type II diabetes, age, obesity, and family history of diabetes play a roll. In Type II diabetes, the pancreas may produce enough insulin, however, cells have become resistant to the insulin produced and it may not work as effectively."
+    ],
+    "expected_output": "Gestational diabetes is a form of diabetes that can develop during pregnancy, in the second or third trimester, in about 2% of pregnancies. It generally resolves after the baby is delivered and is usually treated by diet, although insulin injections may be required. Women who have had diabetes during pregnancy are at higher risk of developing Type II diabetes within 5-10 years.",
+    "source_entry": "Diabetes mellitus",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "423",
+      "424"
+    ],
+    "source_chunk_ids": [
+      "8294446d-71a1-479d-9f0a-93ffe02998d5",
+      "4638e54a-1987-44b8-9c74-f96d90659449"
+    ]
+  },
+  {
+    "id": "g032",
+    "query": "Who is at high risk of developing Type II diabetes?",
+    "ideal_context": [
+      "enough insulin, however, cells have become resistant to the insulin produced and it may not work as effectively. Symptoms of Type II diabetes can begin so gradually that a person may not know that they have it. Early signs are lethargy extreme thirst, and frequent urination. Other symptoms may include sudden weight loss, slow wound healing, urinary tract infections, gum disease, or blurred vision. It is not unusual for Type II diabetes to be detected while a patient is seeing a doctor about another health concern that is actually being caused by the yet undiagnosed diabetes. Individuals who are at high risk of developing Type II diabetes mellitus include people who: • are obese (more than 20% above their ideal body weight) • have a relative with diabetes mellitus • belong to a high-risk ethnic population (African-American, Native American, Hispanic, or Native Hawaiian) • have been diagnosed with gestational diabetes or have delivered a baby weighing more than 9 lbs (4 kg)",
+      "• have been diagnosed with gestational diabetes or have delivered a baby weighing more than 9 lbs (4 kg) • have high blood pressure (140/90 mmHg or above) • have a high density lipoprotein cholesterol level less than or equal to 35 mg/dL and/or a triglyceride level greater than or equal to 250 mg/dL • have had impaired glucose tolerance or impaired fasting glucose on previous testing Several common medications can impair the body’s use of insulin, causing a condition known as secondary diabetes. These medications include treatments for high blood pressure (furosemide, clonidine, and thiazide diuretics ), drugs with hormonal activity ( oral contraceptives , thyroid hormone, progestins, and glucocorticorids), and the anti-inflammation drug indomethacin. Several drugs that are used to treat mood disorders (such as anxiety and depression) can also impair glucose absorption. These drugs include haloperidol, lithium carbonate, phenothiazines, tricyclic antidepressants, and"
+    ],
+    "expected_output": "People at high risk include those who are obese (more than 20% above ideal body weight), have a relative with diabetes mellitus, belong to a high-risk ethnic population (African-American, Native American, Hispanic, or Native Hawaiian), have had gestational diabetes or delivered a baby weighing more than 9 lbs (4 kg), have high blood pressure (140/90 mmHg or above), have an HDL cholesterol level of 35 mg/dL or less and/or a triglyceride level of 250 mg/dL or greater, or have had impaired glucose tolerance or impaired fasting glucose on previous testing.",
+    "source_entry": "Diabetes mellitus",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "424"
+    ],
+    "source_chunk_ids": [
+      "1913907e-bd44-40ae-834f-f15f796b0af1",
+      "61d8159b-67f6-4c8c-83a8-8a906e732e5c"
+    ]
+  },
+  {
+    "id": "g033",
+    "query": "Which blood tests are used to diagnose diabetes, and what results confirm the diagnosis?",
+    "ideal_context": [
+      "ple and the amount of glucose is measured in the remaining plasma. A plasma level of 7.8 mmol/L (200 mg/L) or greater can indicate diabetes. The fasting glucose test is usually repeated on another day to confirm the results. POSTPRANDIAL GLUCOSE TEST. Blood is taken right after the patient has eaten a meal. ORAL GLUCOSE TOLERANCE TEST. Blood samples are taken from a vein before and after a patient drinks a thick, sweet syrup of glucose and other sugars. In a non-diabetic, the level of glucose in the blood goes up immediately after the drink and then decreases gradually as insulin is used by the body to metabolize, or absorb, the sugar. In a diabetic, the glucose in the blood goes up and stays high after drinking the sweetened liquid. A plasma glucose level of 11.1 mmol/L (200 mg/dL) or higher at two hours after drinking the syrup and at one other point during the two-hour test period confirms the diagnosis of diabetes.",
+      "A diagnosis of diabetes is confirmed if there are symptoms of diabetes and a plasma glucose level of at least 11.1 mmol/L, a fasting plasma glucose level of at least 7 mmol/L; or a two-hour plasma glucose level of at least 11.1 mmol/L during an oral glucose tolerance test. Home blood glucose monitoring kits are available so patients with diabetes can monitor their own levels. A small needle or lancet is used to prick the finger and a drop of blood is collected and analyzed by a monitoring device. Some patients may test their blood glucose levels several times during a day and use this information to adjust their doses of insulin. Treatment There is currently no cure for diabetes; the condition, however, can be managed so that patients can live a relatively normal life. Treatment of diabetes focuses on two goals: keeping blood glucose within normal range and preventing the development of long-term complications. Careful monitoring of diet, exercise, and blood"
+    ],
+    "expected_output": "The fasting glucose test is usually repeated on another day to confirm results. The postprandial glucose test draws blood right after a meal, and the oral glucose tolerance test measures blood glucose before and after the patient drinks a sweet glucose syrup; in a diabetic the glucose goes up and stays high. A plasma glucose level of 11.1 mmol/L (200 mg/dL) or higher at two hours and at one other point during the test confirms diabetes. Overall, diagnosis is confirmed if there are symptoms of diabetes and a plasma glucose level of at least 11.1 mmol/L, a fasting plasma glucose of at least 7 mmol/L, or a two-hour plasma glucose of at least 11.1 mmol/L during an oral glucose tolerance test.",
+    "source_entry": "Diabetes mellitus",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "425",
+      "426"
+    ],
+    "source_chunk_ids": [
+      "6aff5ba5-524b-4dcb-9504-dd3716b4273c",
+      "a0b194f2-b737-475d-997f-586013587592"
+    ]
+  },
+  {
+    "id": "g034",
+    "query": "How is Type II diabetes treated compared with Type I diabetes?",
+    "ideal_context": [
+      "and preventing the development of long-term complications. Careful monitoring of diet, exercise, and blood glucose levels are as important as the use of insulin or oral medications in preventing complications of diabetes. Dietary changes Diet and moderate exercise are the first treatments implemented in diabetes. For many Type II diabetics, weight loss may be an important goal in helping them to control their diabetes. A well-balanced, nutritious diet provides approximately 50–60% of calories from carbohydrates, approximately 10–20% of calories from protein, and less than 30% of calories from fat. The number of calories required by an individual depends on their age, weight, and activity level. The calorie intake also needs to be distributed over the course of the entire day so surges of glucose entering the blood system are kept to a minimum. Keeping track of the number of calories provided by different foods can become complicated, so patients are",
+      "tant factor in controlling their condition. The food exchange system, along with a plan of moderate exercise, can help them lose excess weight and improve their overall health. Oral medications Oral medications are available to lower blood glucose in Type II diabetics. The drugs first prescribed for Type II diabetes are in a class of compounds called sulfonylureas and include tolbutamide, tolazamide, acetohexamide, and chlorpropamide. Newer drugs in the same class are now available and include glyburide, glimeperide, and glipizide. The way that these drugs work is not well understood, however, they seem to stimulate cells of the pancreas to produce more insulin. New medications that are available to treat diabetes include metformin, acarbose, and troglitizone. The choice of the right medication depends in part on the individual patient profile. All drugs have side effects that may make them inappropriate for particular patients. Some for example, may stimulate",
+      "have side effects that may make them inappropriate for particular patients. Some for example, may stimulate weight gain or cause stomach irritation, so they may not be the best treatment for someone who is already overweight or who also has stomach ulcers. While these medications are an important aspect of treatment for Type II diabetes, they are not a substitute for a well planned diet and moderate exercise. Oral medications are not effective for Type I diabetes, in which the patient produces little or no insulin. Insulin Patients with Type I diabetes need daily injections of insulin to help their bodies use glucose. The amount and type of insulin required depends on the height, weight, age, food intake, and activity level of the individual diabetic patient. Some patients with Type II diabetes may need to use insulin injections if their diabetes cannot be controlled with diet, exercise, and oral medication. Injections are given subcutaneously, that is, just under the"
+    ],
+    "expected_output": "There is no cure, but diabetes can be managed. Diet and moderate exercise are the first treatments, and weight loss is an important goal for many Type II diabetics. Oral medications that lower blood glucose, such as sulfonylureas (which seem to stimulate the pancreas to produce more insulin) and newer drugs such as metformin, are used for Type II diabetes, but they are not a substitute for a planned diet and moderate exercise and are not effective for Type I diabetes, where the patient produces little or no insulin. Type I patients need daily insulin injections, and some Type II patients also need insulin if diet, exercise, and oral medication cannot control their diabetes.",
+    "source_entry": "Diabetes mellitus",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "426"
+    ],
+    "source_chunk_ids": [
+      "3a3b4c46-4ccb-4e64-aaf7-52c3367c489c",
+      "8af36d99-b282-447c-9d7e-b40281375e62",
+      "fcf955d9-cdf0-4dbd-a369-56ccfaad8954"
+    ]
+  },
+  {
+    "id": "g035",
+    "query": "How is dengue fever transmitted, and why can it not spread directly from person to person?",
+    "ideal_context": [
+      "Dengue fever Definition Dengue fever is a disease caused by one of a number of viruses that are carried by mosquitoes. These mosquitoes then transmit the virus to humans. Description The virus that causes dengue fever is called an arbovirus, which stands for arthropod-borne virus. Mosquitoes are a type of arthropod. In a number of regions, mosquitoes carry this virus and are responsible for passing it along to humans. These regions include the Middle East, the far East, Africa, and the Caribbean Islands. In these locations, the dengue fever arbovirus is endemic, meaning that the virus naturally and consistently lives in that location. The disease only shows up in the United States sporadically. In order to understand how dengue fever is transmitted, several terms need to be defined. The word “host” means an animal (including a human) that can be infect-",
+      "ted, several terms need to be defined. The word “host” means an animal (including a human) that can be infected with a particular disease. The word “vector” means an organism that can carry a particular disease-causing agent (like a virus or bacteria) without actually developing the disease. The vector can then pass the virus or bacteria on to a new host. Many of the common illnesses in the United States (including the common cold, many viral causes of diarrhea, and influenza or “flu”) are spread because the viruses that cause these illness can be passed directly from person to person. However, dengue fever cannot be passed directly from one infected person to another. Instead, the virus responsible for dengue fever requires an intermediate vector, a mosquito, that carries the virus from one host to another. The mosquito that carries the arbovirus responsible for dengue fever is the same type of mosquito that can transmit other diseases, including",
+      "arbovirus responsible for dengue fever is the same type of mosquito that can transmit other diseases, including yellow fever. This mosquito is called Aedes egypti. The most common victims are children younger than 10 years of age. Causes and symptoms Dengue fever can occur when a mosquito carrying the arbovirus bites a human, passing the virus on to the new host. Once in the body, the virus travels to various glands where it multiplies. The virus can then enter the"
+    ],
+    "expected_output": "Dengue fever is caused by an arbovirus (arthropod-borne virus) carried by mosquitoes, which pass it to humans. It cannot be passed directly from one infected person to another. Instead the virus requires an intermediate vector, a mosquito, that carries it from one host to another. The mosquito is called Aedes egypti, the same type that can transmit other diseases such as yellow fever, and the most common victims are children younger than 10 years of age.",
+    "source_entry": "Dengue fever",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "402"
+    ],
+    "source_chunk_ids": [
+      "01b59284-fe50-4320-a8f7-f607610817f0",
+      "e2d64fba-8384-429f-b7e2-b63cdd360315",
+      "885f8534-582e-4f9f-b8c5-393f66e1f6ee"
+    ]
+  },
+  {
+    "id": "g036",
+    "query": "What is the typical course of symptoms in classic dengue fever?",
+    "ideal_context": [
+      "bloodstream. The presence of the virus within the blood vessels, especially those feeding the skin, causes changes to these blood vessels. The vessels swell and leak. The spleen and lymph nodes become enlarged, and patches of liver tissue die. A process called disseminated intravascular coagulation (DIC) occurs, where chemicals responsible for clotting are used up and lead to a risk of severe bleeding (hemorrhage). After the virus has been transmitted to the human host, a period of incubation occurs. During this time (lasting about five to eight days) the virus multiplies. Symptoms of the disease appear suddenly and include high fever, chills, headache, eye pain, red eyes, enlarged lymph nodes, a red flush to the face, lower back pain, extreme weakness, and severe aches in the legs and joints. This initial period of illness lasts about two–three days. After this time, the fever drops rapidly and the patient sweats heavily. After about a day of feeling rela-",
+      "days. After this time, the fever drops rapidly and the patient sweats heavily. After about a day of feeling relatively well, the patient’s temperature increases again, although not as much as the first time. A rash of small red bumps begins on the arms and legs, spreading to the chest, abdomen, and back. It rarely affects the face. The palms of the hands and the soles of the feet become swollen and turn bright red. The characteristic combination of fever, rash, and headache are called the “dengue triad.” Most people recover fully from dengue fever, although weakness and fatigue may last for several weeks. Once a person has been infected with dengue fever, his or her immune system keeps producing cells that prevent reinfection for about a year. More severe illness may occur in some people. These people may be experiencing dengue fever for the first time. However, in some cases a person may have already had dengue fever at one time, recovered, and"
+    ],
+    "expected_output": "After an incubation period of about five to eight days, symptoms appear suddenly: high fever, chills, headache, eye pain, red eyes, enlarged lymph nodes, a red flush to the face, lower back pain, extreme weakness, and severe aches in the legs and joints. This initial illness lasts about two to three days, then the fever drops rapidly and the patient sweats heavily. After about a day of feeling relatively well, the temperature rises again, though not as much, and a rash of small red bumps starts on the arms and legs and spreads to the chest, abdomen, and back, rarely affecting the face. The combination of fever, rash, and headache is called the dengue triad. Most people recover fully, though weakness and fatigue may last several weeks.",
+    "source_entry": "Dengue fever",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "403"
+    ],
+    "source_chunk_ids": [
+      "8633830c-fc2d-404e-a755-3d77fe94d657",
+      "2d779d3d-d44c-4c3c-bc04-98afbd683a87"
+    ]
+  },
+  {
+    "id": "g037",
+    "query": "What is the difference between dengue fever and dengue hemorrhagic fever?",
+    "ideal_context": [
+      "days. After this time, the fever drops rapidly and the patient sweats heavily. After about a day of feeling relatively well, the patient’s temperature increases again, although not as much as the first time. A rash of small red bumps begins on the arms and legs, spreading to the chest, abdomen, and back. It rarely affects the face. The palms of the hands and the soles of the feet become swollen and turn bright red. The characteristic combination of fever, rash, and headache are called the “dengue triad.” Most people recover fully from dengue fever, although weakness and fatigue may last for several weeks. Once a person has been infected with dengue fever, his or her immune system keeps producing cells that prevent reinfection for about a year. More severe illness may occur in some people. These people may be experiencing dengue fever for the first time. However, in some cases a person may have already had dengue fever at one time, recovered, and",
+      "first time. However, in some cases a person may have already had dengue fever at one time, recovered, and then is reinfected with the virus. In these cases, the first infection teaches the immune system to recognize the presence of the arbovirus. When the immune cells encounter the virus during later infections, the immune system over-reacts. These types of illnesses, called dengue hemorrhagic fever (DHF) or dengue shock syndrome (DSS), involve more severe symptoms. Fever and headache are the first symptoms, but the other initial symptoms of dengue fever are absent. The patient develops a cough, followed by the appearance of small purplish spots (petechiae) on the skin. These petechiae are areas where blood is leaking out of the vessels. Large bruised areas appear as the bleeding worsens and abdominal pain may be severe. The patient may begin to vomit a substance that looks like coffee grounds. This is actually a sign of bleeding into the stomach. As the blood ves-",
+      "a substance that looks like coffee grounds. This is actually a sign of bleeding into the stomach. As the blood vessels become more damaged, they leak more and continue to increase in diameter (dilate), causing a decrease in blood flow to all tissues of the body. This state of low blood flow is called shock. Shock can result in damage to the body’s organs (especially the heart and kidneys) because low blood flow deprives them of oxygen. Diagnosis Diagnosis should be suspected in endemic areas whenever a high fever goes on for two to seven days, especially if accompanied by a bleeding tendency. Symptoms of shock should suggest the progression of the disease to DSS. The arbovirus causing dengue fever is one of the few types of arbovirus that can be isolated from the serum of the blood. The serum is the fluid in which blood cells are suspended. Serum can be tested because the phase in which the virus travels throughout the bloodstream is",
+      "may be necessary if severe hemorrhaging occurs. Oxygen should be administered to patients in shock. Prognosis The prognosis for uncomplicated dengue fever is very good, and almost 100% of patients fully recover. However, as many as 6–30% of all patients die when DHF occurs. The death rate is especially high among the youngest patients (under one year old). In places where excellent medical care is available, very close monitoring and immediate treatment of complications lowers the death rate among DHF and DSS patients to about 1%. Prevention Prevention of dengue fever means decreasing the mosquito population. Any sources of standing water (buckets, vases, etc.) where the mosquitoes can breed must be eliminated. Mosquito repellant is recommended for those areas where dengue fever is endemic. To help break the cycle of transmission, sick patients should be"
+    ],
+    "expected_output": "Classic dengue fever features fever, rash, and headache, and almost 100% of patients with uncomplicated dengue recover fully. Dengue hemorrhagic fever (DHF) or dengue shock syndrome (DSS) is more severe and can occur in someone infected for the first time or, in some cases, in someone reinfected after a prior infection, where the immune system over-reacts. In DHF, fever and headache come first but the other initial symptoms of dengue fever are absent. The patient develops a cough, then small purplish spots (petechiae) on the skin, large bruised areas, possibly severe abdominal pain, and vomiting of a coffee-ground-like substance that signals bleeding into the stomach. Leaking, dilating blood vessels reduce blood flow to the tissues, a state called shock, which can damage organs such as the heart and kidneys. As many as 6-30% of patients die when DHF occurs, especially those under one year old, though close monitoring and immediate treatment where excellent care is available lowers the death rate to about 1%.",
+    "source_entry": "Dengue fever",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "403"
+    ],
+    "source_chunk_ids": [
+      "2d779d3d-d44c-4c3c-bc04-98afbd683a87",
+      "a44ad3fa-babc-42da-83b1-5786568171db",
+      "e50f08ef-a0b7-419f-bcd6-33f1a1ad4e4c",
+      "e6279e70-1fce-456b-8001-f831f83e90fc"
+    ]
+  },
+  {
+    "id": "g038",
+    "query": "How is dengue fever treated and prevented?",
+    "ideal_context": [
+      "suspended. Serum can be tested because the phase in which the virus travels throughout the bloodstream is longer in dengue fever than in other arboviral infections. A number of tests are used to look for reactions between the patient’s serum and laboratory-produced antibodies. Antibodies are special cells that recognize the markers (or antigens) present on invading organisms. During these tests, antibodies are added to a sample of the patient’s serum. Healthcare workers then look for reactions that would only occur if viral antigens were present in that serum. Treatment There is no treatment available to shorten the course of dengue fever, DHF, or DSS. Medications can be given to lower the fever and to decrease the pain of muscle aches and headaches. Fluids are given through a needle in a vein to prevent dehydration . Blood transfusions may be necessary if severe hemorrhaging occurs. Oxygen should be administered to patients in shock. Prognosis",
+      "may be necessary if severe hemorrhaging occurs. Oxygen should be administered to patients in shock. Prognosis The prognosis for uncomplicated dengue fever is very good, and almost 100% of patients fully recover. However, as many as 6–30% of all patients die when DHF occurs. The death rate is especially high among the youngest patients (under one year old). In places where excellent medical care is available, very close monitoring and immediate treatment of complications lowers the death rate among DHF and DSS patients to about 1%. Prevention Prevention of dengue fever means decreasing the mosquito population. Any sources of standing water (buckets, vases, etc.) where the mosquitoes can breed must be eliminated. Mosquito repellant is recommended for those areas where dengue fever is endemic. To help break the cycle of transmission, sick patients should be"
+    ],
+    "expected_output": "There is no treatment that shortens the course of dengue fever, DHF, or DSS. Medications can lower the fever and ease muscle aches and headaches, intravenous fluids prevent dehydration, blood transfusions may be needed for severe hemorrhaging, and oxygen should be given to patients in shock. Prevention means decreasing the mosquito population by eliminating sources of standing water such as buckets and vases where mosquitoes breed, and using mosquito repellant in areas where dengue fever is endemic.",
+    "source_entry": "Dengue fever",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "403"
+    ],
+    "source_chunk_ids": [
+      "6e52cddc-e6c1-41f3-b579-fde3ce64dbe6",
+      "e6279e70-1fce-456b-8001-f831f83e90fc"
+    ]
+  },
+  {
+    "id": "g039",
+    "query": "What is cardiac catheterization and what does it examine on each side of the heart?",
+    "ideal_context": [
+      "Cardiac catheterization Definition Cardiac catheterization (also called heart catheterization) is a diagnostic procedure which does a comprehensive examination of how the heart and its blood vessels function. One or more catheters is inserted through a peripheral blood vessel in the arm (antecubital artery or vein) or leg (femoral artery or vein) with x-ray guidance. This procedure gathers information such as adequacy of blood supply through the coronary arteries, blood pressures, blood flow throughout chambers of the heart, collection of blood samples, and x rays of the heart’s ventricles or arteries. A test that can be performed on either side of the heart, cardiac catheterization checks for different func-",
+      "cles or arteries. A test that can be performed on either side of the heart, cardiac catheterization checks for different functions in both the left and right sides. When testing the heart’s right side, tricuspid and pulmonary valve function",
+      "are evaluated, in addition to measuring pressures of and collecting blood samples from the right atrium, ventricle, and pulmonary artery. Left-sided heart catheterization is performed by way of a catheter through an artery which tests the blood flow of the coronary arteries, function of the mitral and aortic valves, and left ventricle. Purpose The primary reason for conducting a cardiac catheterization is to diagnose and manage persons known or suspected to have heart disease, a frequently fatal condition that leads to 1.5 million heart attacks annually in the United States. Symptoms and diagnoses that may lead to performing this procedure include: • chest pain, characterized by prolonged heavy pressure or a squeezing pain • abnormal treadmill stress test • myocardial infarction, also known as a heart attack • congenital heart defects, or heart problems that originated from birth • a diagnosis of valvular-heart disease • a need to measure the heart muscle’s ability to pump blood"
+    ],
+    "expected_output": "Cardiac catheterization is a diagnostic procedure that comprehensively examines how the heart and its blood vessels function. One or more catheters are inserted with x-ray guidance through a peripheral blood vessel in the arm (antecubital artery or vein) or leg (femoral artery or vein). It gathers information such as the adequacy of blood supply through the coronary arteries, blood pressures, blood flow through the heart's chambers, blood samples, and x rays of the ventricles or arteries. On the right side it evaluates tricuspid and pulmonary valve function and measures pressures and collects blood samples from the right atrium, ventricle, and pulmonary artery. Left-sided catheterization, done through an artery, tests blood flow of the coronary arteries and the function of the mitral and aortic valves and the left ventricle.",
+    "source_entry": "Cardiac catheterization",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "31",
+      "32"
+    ],
+    "source_chunk_ids": [
+      "0e1c9978-be4b-447e-bbd5-4e50b2c9c922",
+      "686bf80b-11ff-4192-a00a-46a30a51ddd1",
+      "42741139-6bf9-4478-9c7d-daa83b5ad014"
+    ]
+  },
+  {
+    "id": "g040",
+    "query": "Why might a doctor order a cardiac catheterization?",
+    "ideal_context": [
+      "are evaluated, in addition to measuring pressures of and collecting blood samples from the right atrium, ventricle, and pulmonary artery. Left-sided heart catheterization is performed by way of a catheter through an artery which tests the blood flow of the coronary arteries, function of the mitral and aortic valves, and left ventricle. Purpose The primary reason for conducting a cardiac catheterization is to diagnose and manage persons known or suspected to have heart disease, a frequently fatal condition that leads to 1.5 million heart attacks annually in the United States. Symptoms and diagnoses that may lead to performing this procedure include: • chest pain, characterized by prolonged heavy pressure or a squeezing pain • abnormal treadmill stress test • myocardial infarction, also known as a heart attack • congenital heart defects, or heart problems that originated from birth • a diagnosis of valvular-heart disease • a need to measure the heart muscle’s ability to pump blood",
+      "nated from birth • a diagnosis of valvular-heart disease • a need to measure the heart muscle’s ability to pump blood Typically performed along with angiography, a technique of injecting a dye into the vascular system to outline the heart and blood vessels, a catheterization can aid in the visualization of any blockages, narrowing, or abnormalities in the coronary arteries. If these signs are visible, the cardiologist may assess the patient’s need and readiness for coronary bypass surgery, or perhaps a less invasive approach, such as dilation of a narrowed blood vessel either surgically or with the use of a balloon (angioplasty). When looking at the left side of the heart, fluoroscopic guidance also allows the following diagnoses to be assessed: • enlargement of the left ventricle • ventricular aneurysms (abnormal dilation of a blood vessel) • narrowing of the aortic valve • insufficiency of the aortic or mitral valve • the detour of blood from one side of the heart to the"
+    ],
+    "expected_output": "The primary reason is to diagnose and manage people known or suspected to have heart disease. Symptoms and diagnoses that may lead to it include chest pain, an abnormal treadmill stress test, myocardial infarction (heart attack), congenital heart defects, valvular heart disease, and a need to measure the heart muscle's ability to pump blood. It is typically performed with angiography, injecting dye to outline the heart and blood vessels, which helps visualize blockages, narrowing, or abnormalities in the coronary arteries, and the cardiologist may then assess the patient's need and readiness for coronary bypass surgery or a less invasive approach such as balloon angioplasty.",
+    "source_entry": "Cardiac catheterization",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "32"
+    ],
+    "source_chunk_ids": [
+      "42741139-6bf9-4478-9c7d-daa83b5ad014",
+      "7dea6e4f-3b56-49ee-95a1-b8e69394fee7"
+    ]
+  },
+  {
+    "id": "g041",
+    "query": "How should a patient prepare for a cardiac catheterization?",
+    "ideal_context": [
+      "of the heart. During this time, the patient may experience a hot, flushed feeling or a quickly passing nausea. Coughing or breathing deeply aids in any discomfort. • Medication may be given during the procedure if chest pain is experienced, and nitroglycerin may also be administered to allow expansion of the heart’s blood vessels. • When the test is complete, the physician will remove the catheter and close the skin with several sutures or tape. Preparation Prior to the cardiac catheterization procedure, it is important to relay information to the physician or nurse regarding allergies to shellfish (such as shrimp or scallops) which contain iodine, iodine itself, or the dyes that are commonly used in other diagnostic tests. Because this procedure is categorized as a surgery, the patient will be instructed not to eat or drink anything for at least six hours prior to the test. Just before the test begins, the patient will urinate and change into a hospital gown,",
+      "least six hours prior to the test. Just before the test begins, the patient will urinate and change into a hospital gown, then lie flat on a padded table that may also be tilted in order for the heart to be examined from a variety of angles. Aftercare While cardiac catheterization may be performed on an outpatient basis, a patient may require close monitoring following the procedure while remaining in the hospital for at least 24 hours. The patient will be instructed to rest in bed for at least eight hours immediately after the test. If the catheter was inserted into a vein or artery in the leg or groin area, the leg will be kept extended for four to six hours. If a vein or artery in the arm was used to insert the catheter, the arm will need to remain extended for a minimum of three hours. The patient should expect a hard ridge to form over the incision site that diminishes as the site heals. Bluish discoloration under the skin at the point of insertion"
+    ],
+    "expected_output": "Patients should tell the physician or nurse about allergies to shellfish (which contain iodine), iodine itself, or the dyes commonly used in other diagnostic tests. Because the procedure is categorized as a surgery, the patient is instructed not to eat or drink anything for at least six hours beforehand. Just before the test the patient urinates, changes into a hospital gown, and lies flat on a padded table that may be tilted so the heart can be examined from various angles.",
+    "source_entry": "Cardiac catheterization",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "33"
+    ],
+    "source_chunk_ids": [
+      "2b7576e2-49b0-4eba-8953-7e9deec26c32",
+      "ee593afd-0f61-4149-9ac0-c2504d378806"
+    ]
+  },
+  {
+    "id": "g042",
+    "query": "What happens during a cardiac catheterization procedure?",
+    "ideal_context": [
+      "fluoroscopic (x ray) guidance, a catheter, which may resemble a balloon-tipped tube, is strung through the veins or arteries into the heart, so the cardiologist can monitor a body’s various functions at each moment. Generally a test that lasts two to three hours, a patient should expect the following prior to and during the catheterization procedure: • A mild sedative may be given that will allow the patient to relax but remain conscious during the test. • An intravenous needle will be inserted in the arm to administer medication. Electrodes will be attached to the chest to enable the painless procedure known as an electrocardiograph. • Prior to inserting a catheter into an artery or vein in the arm or leg, the incision site will be made numb by injecting a local anesthetic. When the anesthetic is injected it may feel like a pin-prick followed by a quick stinging sensation. Pressure may also be experienced as the catheter travels through the blood vessel.",
+      "stinging sensation. Pressure may also be experienced as the catheter travels through the blood vessel. • After the catheter is guided into the coronary-artery system, a dye (also called a radiocontrast material) is injected to aid in the identification of any abnormalities",
+      "of the heart. During this time, the patient may experience a hot, flushed feeling or a quickly passing nausea. Coughing or breathing deeply aids in any discomfort. • Medication may be given during the procedure if chest pain is experienced, and nitroglycerin may also be administered to allow expansion of the heart’s blood vessels. • When the test is complete, the physician will remove the catheter and close the skin with several sutures or tape. Preparation Prior to the cardiac catheterization procedure, it is important to relay information to the physician or nurse regarding allergies to shellfish (such as shrimp or scallops) which contain iodine, iodine itself, or the dyes that are commonly used in other diagnostic tests. Because this procedure is categorized as a surgery, the patient will be instructed not to eat or drink anything for at least six hours prior to the test. Just before the test begins, the patient will urinate and change into a hospital gown,"
+    ],
+    "expected_output": "The test generally lasts two to three hours. A mild sedative lets the patient relax but remain conscious, an intravenous needle is placed in the arm, and electrodes are attached to the chest for a painless electrocardiograph. The incision site is numbed with a local anesthetic, and the catheter is guided with fluoroscopic (x ray) guidance through the veins or arteries into the heart. Once the catheter is in the coronary-artery system, a dye is injected to identify abnormalities, which may cause a hot, flushed feeling or a quickly passing nausea; coughing or deep breathing helps with discomfort. Medication may be given for chest pain, and nitroglycerin may be given to expand the heart's blood vessels. When the test is complete the physician removes the catheter and closes the skin with several sutures or tape.",
+    "source_entry": "Cardiac catheterization",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "32",
+      "33"
+    ],
+    "source_chunk_ids": [
+      "544103ec-3bec-4cd8-90e6-9e0f5442fe0d",
+      "31cadbd9-c18f-4896-bcf8-d7281bb93492",
+      "2b7576e2-49b0-4eba-8953-7e9deec26c32"
+    ]
+  },
+  {
+    "id": "g043",
+    "query": "What should a patient expect after a cardiac catheterization?",
+    "ideal_context": [
+      "least six hours prior to the test. Just before the test begins, the patient will urinate and change into a hospital gown, then lie flat on a padded table that may also be tilted in order for the heart to be examined from a variety of angles. Aftercare While cardiac catheterization may be performed on an outpatient basis, a patient may require close monitoring following the procedure while remaining in the hospital for at least 24 hours. The patient will be instructed to rest in bed for at least eight hours immediately after the test. If the catheter was inserted into a vein or artery in the leg or groin area, the leg will be kept extended for four to six hours. If a vein or artery in the arm was used to insert the catheter, the arm will need to remain extended for a minimum of three hours. The patient should expect a hard ridge to form over the incision site that diminishes as the site heals. Bluish discoloration under the skin at the point of insertion",
+      "the incision site that diminishes as the site heals. Bluish discoloration under the skin at the point of insertion should also be expected but fades in two weeks. It is also not uncommon for the incision site to bleed during the first 24 hours following surgery. If this should happen, the patient should apply pressure to the site with a clean tissue or cloth for 10–15 minutes. Risks Similar to all surgical procedures, the cardiac catheterization test does involve some risks. Complications that may occur during the procedure include • cardiac arrhythmias (an irregular heart beat) • pericardial tamponade (a condition that causes excess pressure in the pericardium which affects the heart due to accumulation of excess fluid) • the rare occurrence of myocardial infarction (heart attack) or stroke may also develop due to clotting or plaque rupture of one or more of the coronary or brain arteries. Before left-side catheterization is performed, the"
+    ],
+    "expected_output": "The procedure may be done on an outpatient basis, but a patient may need close monitoring in the hospital for at least 24 hours. The patient rests in bed for at least eight hours; the leg is kept extended for four to six hours if the catheter went into a leg or groin vessel, and the arm for a minimum of three hours if an arm vessel was used. A hard ridge forms over the incision site and diminishes as it heals, and bluish discoloration under the skin fades in two weeks. The site may bleed during the first 24 hours, in which case the patient should apply pressure with a clean tissue or cloth for 10-15 minutes.",
+    "source_entry": "Cardiac catheterization",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "33"
+    ],
+    "source_chunk_ids": [
+      "ee593afd-0f61-4149-9ac0-c2504d378806",
+      "f0f8f3ff-7dc1-44fe-bb91-27a0cc576483"
+    ]
+  },
+  {
+    "id": "g044",
+    "query": "What are the risks of cardiac catheterization, and who is at higher risk?",
+    "ideal_context": [
+      "vessel) • narrowing of the aortic valve • insufficiency of the aortic or mitral valve • the detour of blood from one side of the heart to the other due to septal defects (also known as shunting) Precautions Cardiac catheterization is categorized as an “invasive” procedure which involves the heart, its valves, and coronary arteries, in addition to a large artery in the arm or leg. Due to the nature of the test, it is important to evaluate for the following conditions before considering this procedure: • A diagnosis of a bleeding disorder, poor kidney function, or debilitation. Any of these pre-existing conditions typically raises the risk of the catheterization procedure and may be reason to cancel the procedure. • A diagnosis of heart valve disease. If this is detected, antibiotics may be given before the test to prevent inflammation of the membrane which lines the heart (endocarditis). Description To understand how a cardiac catheterization is able",
+      "the incision site that diminishes as the site heals. Bluish discoloration under the skin at the point of insertion should also be expected but fades in two weeks. It is also not uncommon for the incision site to bleed during the first 24 hours following surgery. If this should happen, the patient should apply pressure to the site with a clean tissue or cloth for 10–15 minutes. Risks Similar to all surgical procedures, the cardiac catheterization test does involve some risks. Complications that may occur during the procedure include • cardiac arrhythmias (an irregular heart beat) • pericardial tamponade (a condition that causes excess pressure in the pericardium which affects the heart due to accumulation of excess fluid) • the rare occurrence of myocardial infarction (heart attack) or stroke may also develop due to clotting or plaque rupture of one or more of the coronary or brain arteries. Before left-side catheterization is performed, the",
+      "plaque rupture of one or more of the coronary or brain arteries. Before left-side catheterization is performed, the anticoagulant medication heparin may be administered. This drug helps decrease the risk of the development of a blood clot in an artery (thrombosis) and blood clots traveling throughout the body (embolization). The risks of the catheterization procedure increase in patients over the age of 60, those who have severe heart failure , or persons with serious valvular heart disease. Normal results Normal findings from a cardiac catheterization will indicate no abnormalities of heart chamber size or configuration, wall motion or thickness, the direction of blood flow, or motion of the valves. Smooth and regular outlines on the x ray indicate normal coronary arteries. An essential part of the catheterization is measuring intracardiac pressures, or the pressure in the heart’s chambers and vessels. Pressure readings that are higher"
+    ],
+    "expected_output": "Because it is an invasive procedure, a bleeding disorder, poor kidney function, or debilitation typically raises the risk and may be a reason to cancel it, and in heart valve disease antibiotics may be given beforehand to prevent endocarditis. Possible complications include cardiac arrhythmias, pericardial tamponade, and, rarely, myocardial infarction or stroke from clotting or plaque rupture. Before left-side catheterization, the anticoagulant heparin may be given to reduce the risk of arterial blood clots and clots traveling through the body. Risks increase in patients over age 60, those with severe heart failure, and those with serious valvular heart disease.",
+    "source_entry": "Cardiac catheterization",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "32",
+      "33"
+    ],
+    "source_chunk_ids": [
+      "947c9b75-9398-4c29-a935-f9b246d53dd7",
+      "f0f8f3ff-7dc1-44fe-bb91-27a0cc576483",
+      "4a97fd1f-d3f4-4732-8cc5-eed0c6bd10dd"
+    ]
+  },
+  {
+    "id": "g045",
+    "query": "What are the differences between definitive, palliative, and supportive cancer therapy?",
+    "ideal_context": [
+      "Cancer therapy, definitive Definition Definitive cancer therapy is a treatment plan designed to potentially cure cancer using one or a combination of interventions including surgery, radiation, chemical agents, or biological therapies. Purpose The primary purpose of definitive care is to establish a cure and to destruct and remove all cancer cells from the infected person. Surgery is not only a diagnostic tool, but also used for tumor removal. The surgeon usually identifies potential candidates for tumor removal and repairs intraoperatively (during the operation procedure). Surgery can be curative for some stomach, genital/urinary, thyroid, breast, skin, and central nervous system cancers. The best chance for a surgical cure is usually with the first opera-",
+      "Cancer therapy, palliative Definition Palliative cancer therapy is treatment specifically directed to help improve the symptoms associated with terminal cancer. Purpose Palliative care is directed to improving symptoms associated with incurable cancer. Care can include surgery, radiation therapy , chemotherapy , symptomatic treatments resulting from cancer, and side effects of treatment. The primary objective of palliative care is to improve the quality of remaining duration of life. Treatment usually involves a combination of modalities (multimodality approach) and numerous specialists are typically involved in the treatment planning process. Therapeutic planning usually involves meticulous coordination with the treatment team. Surgery can be utilized for palliation after careful evaluation and planning. The use of surgery in these cases may reduce the tumor bulk and help improve the quality of",
+      "Cancer therapy, supportive Definition Supportive cancer therapy is the use of medicines to counteract unwanted effects of cancer treatment. Purpose Along with their beneficial effects, many cancer treatments produce uncomfortable and sometimes harmful side effects. For example, cancer drugs may cause nausea or vomiting. They may also destroy red or white blood cells, resulting in a low blood count. Fortunately, many of these side effects can be relieved with other medicines. Description Different kinds of drugs are used for different purposes in supportive cancer therapy. To relieve nausea and vomiting , a physician may prescribe dolasetron (Anzemet), granisetron (Kytril) or ondansetron (Zofran). Drugs called colony stimulating factors are used to help the bone marrow make new white blood cells to replace"
+    ],
+    "expected_output": "Definitive cancer therapy is a treatment plan designed to potentially cure cancer using surgery, radiation, chemical agents, or biological therapies, with the primary purpose of establishing a cure by destroying and removing all cancer cells. Palliative cancer therapy is treatment directed at improving the symptoms of terminal, incurable cancer, with the primary objective of improving the quality of the remaining duration of life. Supportive cancer therapy is the use of medicines to counteract the unwanted effects of cancer treatment, such as nausea, vomiting, and low blood counts.",
+    "source_entry": "Cancer therapy (definitive, palliative, supportive)",
+    "question_type": "comparison",
+    "source_pages": [
+      "14",
+      "17",
+      "18"
+    ],
+    "source_chunk_ids": [
+      "feec65f2-6b33-487e-b0bf-a784deadc8e4",
+      "836f4fd2-383f-45a8-97b3-94b8660aaaf0",
+      "671c3dd4-64e0-4f92-9182-a6edc9299a43"
+    ]
+  },
+  {
+    "id": "g046",
+    "query": "Which drugs are used in supportive cancer therapy and what do they do?",
+    "ideal_context": [
+      "Cancer therapy, supportive Definition Supportive cancer therapy is the use of medicines to counteract unwanted effects of cancer treatment. Purpose Along with their beneficial effects, many cancer treatments produce uncomfortable and sometimes harmful side effects. For example, cancer drugs may cause nausea or vomiting. They may also destroy red or white blood cells, resulting in a low blood count. Fortunately, many of these side effects can be relieved with other medicines. Description Different kinds of drugs are used for different purposes in supportive cancer therapy. To relieve nausea and vomiting , a physician may prescribe dolasetron (Anzemet), granisetron (Kytril) or ondansetron (Zofran). Drugs called colony stimulating factors are used to help the bone marrow make new white blood cells to replace",
+      "Drugs called colony stimulating factors are used to help the bone marrow make new white blood cells to replace those destroyed by cancer treatment. Examples of colony stimulating factors are filgrastim (Neupogen) and sargramostim (Leukine). Another type of drug, epoetin (Epogen, Procrit), stimulates the bone marrow to make new red blood cells. It is a synthetically made version of human erythropoietin that is made naturally in the body and has the same effect on bone marrow."
+    ],
+    "expected_output": "Cancer treatments can cause side effects such as nausea or vomiting and destruction of red or white blood cells, and many can be relieved with other medicines. To relieve nausea and vomiting, a physician may prescribe dolasetron (Anzemet), granisetron (Kytril), or ondansetron (Zofran). Colony stimulating factors such as filgrastim (Neupogen) and sargramostim (Leukine) help the bone marrow make new white blood cells to replace those destroyed by treatment. Epoetin (Epogen, Procrit), a synthetic version of human erythropoietin, stimulates the bone marrow to make new red blood cells.",
+    "source_entry": "Cancer therapy (definitive, palliative, supportive)",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "18"
+    ],
+    "source_chunk_ids": [
+      "671c3dd4-64e0-4f92-9182-a6edc9299a43",
+      "4f7d4a77-a3c5-4009-893c-8c2a522a9036"
+    ]
+  },
+  {
+    "id": "g047",
+    "query": "How can surgery, radiotherapy, and chemotherapy be used in palliative cancer care, and what symptoms commonly become problematic?",
+    "ideal_context": [
+      "Cancer therapy, palliative Definition Palliative cancer therapy is treatment specifically directed to help improve the symptoms associated with terminal cancer. Purpose Palliative care is directed to improving symptoms associated with incurable cancer. Care can include surgery, radiation therapy , chemotherapy , symptomatic treatments resulting from cancer, and side effects of treatment. The primary objective of palliative care is to improve the quality of remaining duration of life. Treatment usually involves a combination of modalities (multimodality approach) and numerous specialists are typically involved in the treatment planning process. Therapeutic planning usually involves meticulous coordination with the treatment team. Surgery can be utilized for palliation after careful evaluation and planning. The use of surgery in these cases may reduce the tumor bulk and help improve the quality of",
+      "evaluation and planning. The use of surgery in these cases may reduce the tumor bulk and help improve the quality of life by relieving pain, alleviating obstruction, or controlling bleeding. Radiotherapy for terminal cancer patients can also alleviate pain, bleeding, and obstruction of neighboring areas. Chemotherapy may be helpful to reduce tumor size and provide some reduction to metastatic disease. Long-term chemotherapy patients develop drug resistance, a situation that renders chemotherapeutic treatments ineffective. If this occurs patients are usually given a second line medication or, if admission criteria are met, they may participate in an experimental research protocol. Palliative treatments and terminal cancer in combination can cause many symptoms that can become problematic. These symptoms commonly include pain, nausea, vomiting, difficulty in breathing, constipation, dehydration, agitation, and delirium. The palliative treatment-planning"
+    ],
+    "expected_output": "Palliative care aims to improve symptoms of incurable cancer and the quality of remaining life, and may include surgery, radiation therapy, chemotherapy, and symptomatic treatments, usually using a combination of modalities with many specialists involved. Surgery can reduce tumor bulk and improve quality of life by relieving pain, alleviating obstruction, or controlling bleeding. Radiotherapy can alleviate pain, bleeding, and obstruction of neighboring areas. Chemotherapy may reduce tumor size and provide some reduction of metastatic disease, but long-term patients develop drug resistance, after which they usually receive a second line medication or may join an experimental research protocol if admission criteria are met. Symptoms that commonly become problematic include pain, nausea, vomiting, difficulty breathing, constipation, dehydration, agitation, and delirium.",
+    "source_entry": "Cancer therapy (definitive, palliative, supportive)",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "17"
+    ],
+    "source_chunk_ids": [
+      "836f4fd2-383f-45a8-97b3-94b8660aaaf0",
+      "ae79bb86-6d32-4d9c-bb4c-fdfa8a2f985a"
+    ]
+  },
+  {
+    "id": "g048",
+    "query": "How does the WHO analgesic ladder guide pain management in terminal cancer, and what are the risks of opioids?",
+    "ideal_context": [
+      "A careful history is necessary to assess duration, severity, and location of pain. A physical examinationmay verify the presence of pain. Imaging analysis may further confirm the presence of potential causes of pain. The World Health Organization (WHO) recommends an analgesic ladder. This treatment approach provides medication selections based on previous analgesic use and severity of pain. The ladder starts with the use of non-opioid (non-morphine) drugs such as aspirin, acetaminophin, or nonsteroidal anti-inflammatory medications for control of mild pain. Chronic pain must be treated with constant and consistently administered medication(s). The “take as needed” approach is not advised. Supplemental doses may be recommended in addition to the standard dose for circumstances that may worsen pain. Opioids (i.e., morphine and codeine) are the medications of choice for moderate to severe pain. Doses are adjusted to produce maximum pain",
+      "codeine) are the medications of choice for moderate to severe pain. Doses are adjusted to produce maximum pain relief while minimizing side effects. These medications are conveniently administered orally. Administering steroids can help reduce nausea and vomiting. Delirium and anxiety may be improved by psychoactive medications. Aftercare Care for palliation is continuous and consistent for the remainder of life. Patients who have less than six months of life remaining may choose a hospice to stop treatment and control pain. Risks Patients taking opioids for pain relief can develop tolerance and dependence. Tolerance develops when a patient requires increasing amounts of medication to produce pain reduction. Dependence shows characteristic withdrawal symptoms if medications are abruptly stopped. These symptoms can be avoided by tapering down doses in the event that these medications should be stopped."
+    ],
+    "expected_output": "The World Health Organization recommends an analgesic ladder that selects medication based on previous analgesic use and pain severity. It starts with non-opioid drugs such as aspirin, acetaminophen, or non-steroidal anti-inflammatory medications for mild pain. Chronic pain must be treated with constant, consistently administered medication, not an as-needed approach, and supplemental doses may be added for circumstances that worsen pain. Opioids such as morphine and codeine are the medications of choice for moderate to severe pain, with doses adjusted for maximum relief and minimal side effects and conveniently given orally. Steroids can help reduce nausea and vomiting, and psychoactive medications may improve delirium and anxiety. Patients taking opioids can develop tolerance (needing increasing amounts) and dependence (withdrawal symptoms if stopped abruptly), which can be avoided by tapering doses.",
+    "source_entry": "Cancer therapy (definitive, palliative, supportive)",
+    "question_type": "multi_chunk",
+    "source_pages": [
+      "18"
+    ],
+    "source_chunk_ids": [
+      "2f71471c-264c-478d-aa65-f608224e5114",
+      "9d094ecc-3452-42e9-b638-e5b31caade2e"
+    ]
+  }
+]
