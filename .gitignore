@@ -54,3 +54,4 @@ pyproject.toml
 .python-version
 # ---------- Optional ----------
 # The Gale Encyclopedia PDF is copyrighted. Uncomment to keep it out of GitHub:
+.github/workflows/
