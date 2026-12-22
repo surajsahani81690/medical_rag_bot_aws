@@ -45,6 +45,7 @@ logs/
 .idea/
 .DS_Store
 Thumbs.db
+medibot-key.pem 
 
 redis_code.py
 test.py
@@ -55,3 +56,4 @@ pyproject.toml
 # ---------- Optional ----------
 # The Gale Encyclopedia PDF is copyrighted. Uncomment to keep it out of GitHub:
 .github/workflows/
+.dockerignore 
